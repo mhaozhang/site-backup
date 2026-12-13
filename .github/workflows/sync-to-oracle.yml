@@ -9,6 +9,7 @@ on:
       - '.github/workflows/sync-to-oracle.yml'
   workflow_dispatch:
   schedule:
+    # 每天北京时间 10:00（UTC 02:00）兜底跑一次，防漏
     - cron: '0 2 * * *'
 
 jobs:
@@ -17,6 +18,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Setup SSH
         run: |
@@ -30,17 +33,65 @@ jobs:
           ssh -o BatchMode=yes -o ConnectTimeout=20 opc@"${{ vars.ORACLE_HOST }}" 'echo CONNECT_OK; hostname'
 
       - name: Sync QWEN
+        if: hashFiles('QWEN/**') != ''
         run: |
-          rsync -avz --delete --exclude '.DS_Store' \
+          rsync -avz --delete \
+            --exclude '.DS_Store' \
             -e "ssh -o BatchMode=yes -o ConnectTimeout=20" \
             QWEN/ opc@"${{ vars.ORACLE_HOST }}":/home/opc/site/QWEN/
 
       - name: Sync LIGHTVELA
+        if: hashFiles('LIGHTVELA/**') != ''
         run: |
-          rsync -avz --delete --exclude '.DS_Store' \
+          rsync -avz --delete \
+            --exclude '.DS_Store' \
             -e "ssh -o BatchMode=yes -o ConnectTimeout=20" \
             LIGHTVELA/ opc@"${{ vars.ORACLE_HOST }}":/home/opc/site/LIGHTVELA/
 
+      # 以下三个是独立仓库，不在本仓库里。clone 后原样镜像到甲骨文。
+      # 全部 public，用 Actions 默认 GITHUB_TOKEN 即可读取，无需额外 Secret。
+      - name: Clone sibling repos
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          mkdir -p /tmp/mirror
+          for repo in moonlightstar us-daily-brief mingyue-dashboard; do
+            echo "::group::clone $repo"
+            rm -rf "/tmp/mirror/$repo"
+            if git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${OWNER}/${repo}.git" "/tmp/mirror/$repo"; then
+              rm -rf "/tmp/mirror/$repo/.git"
+              echo "OK $repo: $(find "/tmp/mirror/$repo" -type f | wc -l) files"
+            else
+              echo "::warning::clone failed: $repo"
+            fi
+            echo "::endgroup::"
+          done
+
+      - name: Sync sibling repos to Oracle
+        run: |
+          for repo in moonlightstar us-daily-brief mingyue-dashboard; do
+            src="/tmp/mirror/$repo"
+            if [ -d "$src" ] && [ -n "$(ls -A "$src" 2>/dev/null)" ]; then
+              echo "::group::rsync $repo"
+              ssh -o BatchMode=yes -o ConnectTimeout=20 opc@"${{ vars.ORACLE_HOST }}" \
+                "mkdir -p /home/opc/site/$repo"
+              rsync -avz --delete \
+                --exclude '.DS_Store' \
+                -e "ssh -o BatchMode=yes -o ConnectTimeout=20" \
+                "$src/" opc@"${{ vars.ORACLE_HOST }}":/home/opc/site/$repo/
+              echo "::endgroup::"
+            else
+              echo "::warning::skip $repo (empty or missing)"
+            fi
+          done
+
       - name: Verify remote
         run: |
-          ssh -o BatchMode=yes opc@"${{ vars.ORACLE_HOST }}" 'echo "--- QWEN ---"; ls -1 /home/opc/site/QWEN 2>/dev/null | head; echo "--- LIGHTVELA ---"; ls -1 /home/opc/site/LIGHTVELA 2>/dev/null | head; df -h /home/opc | tail -1'
+          ssh -o BatchMode=yes opc@"${{ vars.ORACLE_HOST }}" \
+            'echo "--- QWEN ---"; ls -1 /home/opc/site/QWEN 2>/dev/null | head -10;
+             echo "--- LIGHTVELA ---"; ls -1 /home/opc/site/LIGHTVELA 2>/dev/null | head -10;
+             for r in moonlightstar us-daily-brief mingyue-dashboard; do
+               echo "--- $r ---"; ls -1 "/home/opc/site/$r" 2>/dev/null | head -10;
+             done;
+             echo "--- disk ---"; df -h /home/opc | tail -1'
