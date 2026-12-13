@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%3E%3Cpath%20d=%22M12%203a6%206%200%200%200%209%209%209%209%200%201%201-9-9Z%22%20fill=%22%23818cf8%22/%3E%3C/svg%3E">
+<title>美股盘后与亚太盘前速览 · 2026-11-20 09:00</title>
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--card2:#1c2230;--line:#30363d;--txt:#e6edf3;--muted:#8b949e;--up:#ff5c5c;--down:#26c281;--gold:#d4a017;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;background:var(--bg);color:var(--txt);line-height:1.7;font-size:15px;padding:20px 14px 40px;}
+  .wrap{max-width:920px;margin:0 auto;}
+  header{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:14px;}
+  h1{font-size:22px;}
+  h1 .d{color:var(--gold);}
+  .meta{color:var(--muted);font-size:13px;margin-top:8px;}
+  .banner{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:12.5px;color:var(--muted);margin:12px 0;}
+  .banner b{color:var(--txt);}
+  h2{font-size:18px;margin:30px 0 12px;padding-left:10px;border-left:4px solid var(--gold);scroll-margin-top:70px;}
+  h3{font-size:15px;margin:16px 0 8px;color:var(--txt);}
+  .half{margin:34px 0 10px;padding:14px 16px;border-radius:10px;background:linear-gradient(135deg,#1c2230,#161b22);border:1px solid #6e5a18;text-align:center;font-size:17px;font-weight:800;color:var(--gold);letter-spacing:2px;}
+  .pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:10px;margin:2px 4px 2px 0;vertical-align:1px;}
+  .p-up{background:#3d1a1a;color:var(--up);border:1px solid #6e2c2c;}
+  .p-down{background:#12281e;color:var(--down);border:1px solid #2c5e46;}
+  .p-neutral{background:#21262d;color:var(--muted);border:1px solid var(--line);}
+  .p-watch{background:#2d2607;color:#e3b341;border:1px solid #6e5a18;}
+  .p-fund{background:#0d1f33;color:#58a6ff;border:1px solid #1f4a70;}
+  .p-var{background:#241b38;color:#bc8cff;border:1px solid #4a3670;}
+  .p-ah{background:#33200a;color:#f0883e;border:1px solid #6e4a18;}
+  .tbc{background:#161b22;border-left:4px solid #6e7681;border-radius:4px;padding:10px 12px;color:var(--muted);font-size:13.5px;margin:10px 0;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:12px 0;}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin:12px 0;}
+  .kv{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;}
+  .kv .k{color:var(--muted);font-size:12.5px;}
+  .kv .v{font-size:17px;font-weight:700;margin-top:3px;word-break:break-all;}
+  .kv .s{font-size:12px;margin-top:2px;}
+  .up{color:var(--up);font-weight:700;}
+  .down{color:var(--down);font-weight:700;}
+  .tbl-wrap{overflow-x:auto;margin:12px 0;border-radius:8px;border:1px solid var(--line);position:relative;}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:640px;background:var(--card);}
+  thead th{position:sticky;top:0;background:var(--card2);z-index:3;text-align:left;padding:9px 12px;white-space:nowrap;border-bottom:1px solid var(--line);font-size:13px;}
+  tbody td{padding:9px 12px;border-bottom:1px solid #21262d;vertical-align:top;}
+  tbody td:first-child{position:sticky;left:0;background:var(--card);font-weight:600;white-space:nowrap;}
+  tr:nth-child(even) td{background:#151a21;}
+  tr:nth-child(even) td:first-child{background:#151a21;}
+  .src{color:var(--muted);font-size:11.5px;}
+  .op{color:#e3b341;font-size:12px;font-weight:600;}
+  nav{position:sticky;top:0;background:rgba(13,17,23,.95);backdrop-filter:blur(6px);z-index:10;display:flex;gap:8px;overflow-x:auto;padding:10px 2px;border-bottom:1px solid var(--line);}
+  nav a{color:#58a6ff;text-decoration:none;font-size:12.5px;white-space:nowrap;border:1px solid var(--line);border-radius:14px;padding:3px 10px;background:var(--card);}
+  .view{background:linear-gradient(135deg,#1c2230,#161b22);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:12px 0;}
+  .view .li{padding:7px 0;border-bottom:1px dashed #21262d;font-size:14px;}
+  .view .li:last-child{border-bottom:none;}
+  .view .end{margin-top:8px;color:var(--muted);font-size:12.5px;}
+  .verdict{background:#1c2230;border-left:4px solid var(--gold);border-radius:4px;padding:12px 14px;margin:14px 0;font-size:14px;}
+  footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;}
+  footer p{margin:4px 0;}
+  .muted{color:var(--muted);}
+  i.muted{font-style:italic;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>美股盘后与亚太盘前速览 · <span class="d">2026-11-20（周五）</span> 09:00</h1>
+  <div class="meta">
+    美股为美东 11-19 交易日 · A股/港股/日韩为当日盘前/盘中 ｜
+    北京 09:00 推送 · 美股：美东 11-19 收盘 / 盘后快照截至北京 09:00（美东冬令时 EST）· 日韩：当地 10:00 盘中 · A股/港股：盘前 · 数据口径：腾讯自选股 / 英为财情 / 东方财富 / 智通财经 / 第一财经 / 财联社 / 金十 / 华尔街见闻 / 公司公告
+  </div>
+  <div class="banner">
+    ⚠️ <b>本期为试运行补跑</b>：任务于 2026-11-20 17:20 前后执行（当日 09:00 调度链路尚未建成，本篇为链路验证试运行）。<b>美股板块</b>为美东 11-19 收盘 + 盘后完整口径（补跑时点盘后早已结束，口径有效）；<b>日韩/A股/港股板块</b>为当日 09:00 时点口径<b>未取到</b>，本篇以「当日收盘回看（补跑标注）」替代呈现，均已显著标注、未冒充 09:00 盘中口径。数据说明：美股收盘截至美东 16:00、盘后截至北京 09:00 且盘后流动性较低波动可能放大；日韩为当地 10:00 盘中非收盘（本篇为回看）；A股 09:00 未开盘、港股为开市前时段，均不含盘前涨跌幅；涨红跌绿；仅供参考，非投资建议。
+  </div>
+</header>
+
+<nav>
+  <a href="#view">速览</a><a href="#s1">一 收盘复盘</a><a href="#s2">二 板块风格</a><a href="#s3">三 七姐妹</a><a href="#s4">四 半导科技</a><a href="#s5">五 医疗</a><a href="#s6">六 全市场</a><a href="#s7">七 盘后财报</a><a href="#s8">八 全天信息</a><a href="#s9">九 次日关注</a><a href="#s10">十 日韩盘中</a><a href="#s11">十一 隔夜映射</a><a href="#s12">十二 A股盘前</a><a href="#s13">十三 港股盘前</a><a href="#s14">十四 亚太异动</a><a href="#s15">十五 今晨信息</a><a href="#s16">十六 开盘关注</a>
+</nav>
+
+<div class="view" id="view">
+  <h3>60 秒速览</h3>
+  <div class="li"><span class="pill p-down">利空</span>标普 <b>7175.83 / −2.02%</b> 连跌六天，纳指 −2.25%，道指 −2.19%</div>
+  <div class="li"><span class="pill p-fund">资金面</span>Anthropic IPO 首日 +17.1%，机构抽血效应引发全市场抛售</div>
+  <div class="li"><span class="pill p-ah">盘后异动</span>Anthropic 盘后 −4%、AMD 盘后 −2%（盘后波动可能放大）</div>
+  <div class="li"><span class="pill p-down">利空</span>黄金 14 个月新低、美元指数 19 个月新高，鹰派纪要是主因</div>
+  <div class="li"><span class="pill p-down">利空</span>日经 −5.06%、KOSPI −5.21%，KOSDAQ 触发熔断（回看口径）</div>
+  <div class="li"><span class="pill p-down">利空</span>恒指失守 23000、恒生科技创近两年新低（回看口径）</div>
+  <div class="li"><span class="pill p-watch">关注</span>A股相对抗跌：上证 −1.23% vs 日韩 −5%（回看口径）</div>
+  <div class="end">美股最强主线：无（普跌，防御股亦失守）｜最弱板块：半导体＋医疗医保｜盘后最大变量：Anthropic 次日走势与 MSCI 纳入｜日韩盘中方向：深度下挫（KOSDAQ 熔断）｜A股情绪：偏弱但相对抗跌、结构分化｜港股情绪：偏弱｜今日最大变量：日韩跌幅传导 + LPR 公布（09:15）</div>
+</div>
+
+<div class="half">━━ 上半场 · 美股盘后（美东 11-19 交易日）━━</div>
+
+<h2 id="s1">一、美股收盘复盘</h2>
+<div class="kpis">
+  <div class="kv"><div class="k">道指</div><div class="v">49097.06</div><div class="s"><span class="down">−2.19%</span> · 美东11-19收盘 · 新华社</div></div>
+  <div class="kv"><div class="k">标普 500</div><div class="v">7175.83</div><div class="s"><span class="down">−2.02%</span> 连跌六天 · 新华社</div></div>
+  <div class="kv"><div class="k">纳指</div><div class="v">23879.20</div><div class="s"><span class="down">−2.25%</span> · 新华社</div></div>
+  <div class="kv"><div class="k">罗素 2000</div><div class="v"><i class="muted">暂未取到</i></div><div class="s">试运行未覆盖</div></div>
+</div>
+<div class="kpis">
+  <div class="kv"><div class="k">VIX</div><div class="v">逼近 30</div><div class="s">日内飙升接近30 · 视频转述待核</div></div>
+  <div class="kv"><div class="k">美元指数</div><div class="v">103.73</div><div class="s">−0.11%（高位回落）· 周三曾创19个月新高 · 金投网</div></div>
+  <div class="kv"><div class="k">现货黄金</div><div class="v">$3,724.67</div><div class="s">周三−3%+ 创14个月新低 · 中金在线</div></div>
+  <div class="kv"><div class="k">WTI</div><div class="v">83.21</div><div class="s">−0.06% · 周四结算 · 微博早报</div></div>
+  <div class="kv"><div class="k">比特币</div><div class="v">$61,922.60</div><div class="s">−2.71%（24h）· CMC 16:32快照（补跑）</div></div>
+  <div class="kv"><div class="k">10Y 美债</div><div class="v"><i class="muted">暂未取到</i></div><div class="s">实际收益率逼近3%（同花顺）</div></div>
+  <div class="kv"><div class="k">人民币汇率</div><div class="v"><i class="muted">暂未取到</i></div><div class="s">试运行未覆盖</div></div>
+</div>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>情绪指标</th><th>数值</th><th>口径 / 来源</th></tr></thead>
+  <tbody>
+    <tr><td>标普涨跌家数</td><td>464 跌 / 38 涨</td><td class="src">11-19 收盘 · 视野环球财经视频转述（B 站转写），待核</td></tr>
+    <tr><td>纳指 100 / 道指 30 宽度</td><td>90 跌/11 涨；29 跌/1 涨</td><td class="src">同上（视频转述，待核）</td></tr>
+    <tr><td>成交额变化</td><td><i class="muted">暂未取到</i></td><td class="src">—</td></tr>
+    <tr><td>对冲基金仓位</td><td>半导体净敞口低于软件（2026 年初以来首次交叉）；价值股净敞口五年最高</td><td class="src">据视野环球财经视频转述（高盛主经纪商口径），待核</td></tr>
+  </tbody>
+</table></div>
+<div class="verdict">一句话总结（<span class="op">观点</span>）：高开（纳指一度 +2%）→ AMD 做空报告 → Anthropic 开盘二次砸盘 → 全天普跌、防御股失守——这是「流动性被抽走 + 鹰派加息担忧」的双重挤压，而非单一事件冲击；带宽 464/38 的极端值与 VIX 逼近 30 组合，恐慌已进入异常区间但尚在「正常修正」框架内。</div>
+
+<h2 id="s2">二、板块与风格复盘</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>板块</th><th>表现</th><th>备注 / 代表个股</th></tr></thead>
+  <tbody>
+    <tr><td>半导体 / 科技硬件</td><td><span class="down">最弱主线</span></td><td>AMD 遭做空 −7%、光通信 COHR 两周 −40%（视频转述待核）；周三英伟达财报后高开低走已定基调</td></tr>
+    <tr><td>医疗医保</td><td><span class="down">重挫</span></td><td>医保欺诈报告（追索资金，尚无定论）发酵拖累道指（周三起延续）；礼来周三 −2%+</td></tr>
+    <tr><td>防御股（消费/医疗）</td><td><span class="down">转跌</span></td><td>此前抗跌属性失效，泥沙俱下（视野视频转述，待核）</td></tr>
+    <tr><td>中概股</td><td><i class="muted">暂未取到（周四）</i></td><td>周三普跌（新浪隔夜要闻）</td></tr>
+    <tr><td>欧股（11-18 收盘）</td><td>DAX <span class="down">−1.19%</span> / CAC <span class="down">−0.85%</span> / FTSE <span class="down">−1.30%</span></td><td class="src">网易国际金融要情，周四欧股收盘值未取到</td></tr>
+  </tbody>
+</table></div>
+<div class="verdict">风格与轮动（<span class="op">观点</span>）：大盘强于小盘被打破——高 beta（半导体、医保）领跌、防御板块补跌；对冲基金把半导体净敞口卖到低于软件是 2026 年初以来首次，说明本轮是「主动降杠杆」而非「换仓轮动」；价值股净敞口五年最高进一步印证防御抱团，但当防御也开始失守时，通常是去杠杆的尾声信号（待下一交易日验证）。</div>
+
+<h2 id="s3">三、美股七姐妹收盘与盘后异动</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>代码</th><th>名称</th><th>收盘涨跌幅<br>（美东11-19）</th><th>收盘价</th><th>盘后涨跌幅</th><th>异动原因 / 备注</th></tr></thead>
+  <tbody>
+    <tr><td>MSFT</td><td>微软</td><td><i class="muted">暂未取到</i></td><td>跌破 490（视频转述待核）</td><td><i class="muted">暂无</i></td><td>财报后 AI capex 担忧延续；震荡支撑 469–485（视野视频，观点转述）</td></tr>
+    <tr><td>NVDA</td><td>英伟达</td><td><i class="muted">暂未取到</i></td><td>—</td><td><i class="muted">暂无</i></td><td>周三财报超预期仍收 −2.89%；周四盘中一度 +4% 后随大盘跳水；领导层风波与出口管制不确定性（财联社/环球市场播报）</td></tr>
+    <tr><td>AMZN</td><td>亚马逊</td><td><i class="muted">暂未取到</i></td><td>—</td><td><i class="muted">暂无</i></td><td>周三曾 +3~4%；周四「把昨日涨幅全数跌回」（NaNa视频转述待核）；投资 Anthropic IPO 落地未带飞反被抽血</td></tr>
+    <tr><td>AAPL</td><td>苹果</td><td><i class="muted">暂未取到</i></td><td>—</td><td><i class="muted">暂无</i></td><td>周四盘中 −0.69%（21财经 22:50 盘中值）；七姐妹中相对抗跌</td></tr>
+    <tr><td>GOOGL</td><td>谷歌</td><td><i class="muted">暂未取到</i></td><td>—</td><td><i class="muted">暂无</i></td><td>周四盘中曾 +3.15% 后回落（21财经盘中值）；CEO「算力不够用」遭空头集中火力（NaNa视频转述待核）</td></tr>
+    <tr><td>META</td><td>Meta</td><td><i class="muted">暂未取到</i></td><td>—</td><td><i class="muted">暂无</i></td><td>周四盘中 +0.98%（21财经盘中值）</td></tr>
+    <tr><td>TSLA</td><td>特斯拉</td><td><i class="muted">暂未取到</i></td><td>—</td><td><i class="muted">暂无</i></td><td>SpaceX 合并消息真真假假（视野视频转述）；马斯克评黄仁勋离任「把乔丹踢出连胜球队」（新浪 11-19 17:35 转述）</td></tr>
+  </tbody>
+</table></div>
+<p class="src">口径说明：周四（11-19）七姐妹收盘精确涨跌幅未取到（试运行无腾讯自选股盘后通道），表中备注列带「盘中值/周三收盘」者均显著标注口径，未冒充周四收盘。下期正式轮次补齐。</p>
+
+<h2 id="s4">四、半导体与科技股收盘与盘后异动</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>代码</th><th>名称</th><th>收盘涨跌幅</th><th>收盘价</th><th>盘后</th><th>异动原因</th></tr></thead>
+  <tbody>
+    <tr><td>ANT</td><td>Anthropic（新上市）</td><td><span class="up">+17.10%</span>（对发行价83）</td><td>97.17</td><td><span class="down">−4%</span>（盘后，视频转述待核）</td><td>史上最大 IPO；高开 111.5→高点 115.1→收 97.17，追高资金全部被套；MSCI 12-01 纳入（多源确认）</td></tr>
+    <tr><td>AMD</td><td>AMD</td><td><span class="down">−7%</span>（视频转述待核）</td><td>砸穿 500</td><td><span class="down">−2%</span>（待核）</td><td>Hunterbrook 做空报告：指控与列黑名单中国服务器商业务联系；盘中 +5%→−11% 剧烈反转</td></tr>
+    <tr><td>INTC</td><td>英特尔</td><td><span class="up">+1.90%</span>（视频转述待核）</td><td>—</td><td><i class="muted">暂无</i></td><td>18A 工艺签下首位外部客户（身份未披露）；对比大盘普跌更显事件强度</td></tr>
+    <tr><td>SPCX</td><td>SpaceX</td><td><span class="down">−3.50%</span>（视频转述待核）</td><td>—</td><td><i class="muted">暂无</i></td><td>计划 ≥320 亿美元债务融资（芯片融资交易一部分，4–6 年期）</td></tr>
+    <tr><td>PANW</td><td>Palo Alto Networks</td><td>周三收涨近 10%</td><td>—</td><td>周三盘后 <span class="up">+12%</span>（财联社）</td><td>网络安全业绩超预期，盘后延续大涨（延续异动）</td></tr>
+    <tr><td>—</td><td>（周三收盘口径参照）</td><td colspan="4">英伟达 −2.89%、高通 −4%、美光 −1%、博通 +3%、阿斯麦 +0.88%、CoreWeave −4%、派拓网络 +近10%（财联社 11-19 06:00，为美东 11-18 收盘值，非周四）</td><td class="src">周四半导体个股收盘值未取到</td></tr>
+  </tbody>
+</table></div>
+<p class="src">当日最强主线：无（板块性下跌）；最弱主线：半导体（AMD 做空 + Anthropic 抽血双击）。盘后报价波动可能放大。</p>
+
+<h2 id="s5">五、医疗健康股收盘与盘后异动</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>代码</th><th>名称</th><th>收盘涨跌幅</th><th>盘后</th><th>异动原因</th></tr></thead>
+  <tbody>
+    <tr><td>UNH 等</td><td>医保板块（UNH/BIIB/ISRG/VRTX/ABBV/LLY/REGN/BMY）</td><td><i class="muted">周四个股暂未取到</i></td><td><i class="muted">暂无</i></td><td>医保欺诈报告（追索资金、尚无定论）自周三发酵拖累道指；板块以个股事件驱动为主（视频/财联社转述）</td></tr>
+    <tr><td>LLY</td><td>礼来</td><td>周三 −2%+（财联社）</td><td><i class="muted">暂无</i></td><td>随医保板块调整（延续提示）</td></tr>
+    <tr><td>ISRG</td><td>直觉外科</td><td><i class="muted">暂未取到</i></td><td><i class="muted">暂无</i></td><td>播主持仓观察标的（视野视频，观点转述，非事件驱动）</td></tr>
+  </tbody>
+</table></div>
+<p class="src">当日无新 FDA 批准/PDUFA 决定取到；无精确盘后涨跌幅。下期正式轮次补齐。</p>
+
+<h2 id="s6">六、全市场涨跌幅较大与成交量活跃个股</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>代码</th><th>名称</th><th>涨跌幅（口径）</th><th>异动原因</th></tr></thead>
+  <tbody>
+    <tr><td>PANW</td><td>Palo Alto Networks</td><td><span class="up">+10%→盘后+12%</span>（周三收盘/盘后）</td><td>网络安全财报超预期（财联社 11-19 05:39）</td></tr>
+    <tr><td>ANT</td><td>Anthropic</td><td><span class="up">+17.10%</span>（周四）</td><td>IPO 首日，成交极端放大（散户流入史上第三大 IPO 日）</td></tr>
+    <tr><td>AMD</td><td>AMD</td><td><span class="down">−7%</span>（周四，待核）</td><td>做空报告狙击（见上）</td></tr>
+    <tr><td>CRWV</td><td>CoreWeave</td><td><span class="down">−4%</span>（周三）</td><td>AI 循环融资担忧延续（财联社；与 CDS 走高呼应，NaNa视频转述）</td></tr>
+    <tr><td>PTRX</td><td>派拓网络 = PANW</td><td>同 PANW 行</td><td>（同一公司中文名）</td></tr>
+  </tbody>
+</table></div>
+<p class="src">成交量排序数据暂未取到（试运行无逐股成交量通道）。全市场最大涨幅集中在网络安全（PANW）与新上市 AI（ANT）；最大跌幅集中在半导体（AMD/光通信）与医保（欺诈报告）。以上为基于公开信息的异动提示，不构成个股推荐。</p>
+
+<h2 id="s7">七、盘后财报与公司新闻</h2>
+<div class="card">
+  <b>① Anthropic 盘后 −4%、机构配售反常</b><br>
+  事件：上市首日收 97.17 后盘后继续下探约 4%；超半数申购机构未获配售，散户额度反常偏多。<br>
+  来源与时间：视野环球财经视频转述（11-20 上传，盘后口径待核）｜影响路径：<span class="pill p-down">利空</span> 追高资金被套 +「机构不要」信号压制 AI 板块情绪｜涉及：AI/科技。
+</div>
+<div class="card">
+  <b>② Palo Alto Networks 盘后 +12%（延续异动）</b><br>
+  事件：周三盘后涨幅扩大至 12%，上一交易日已收涨近 10%。<br>
+  来源与时间：财联社 11-19 05:39｜影响路径：<span class="pill p-up">利好</span> 网络安全板块业绩验证｜涉及：网络安全/SaaS。
+</div>
+<div class="card">
+  <b>③ 英特尔 18A 签首位外部客户</b><br>
+  事件：公司确认 18A 制程签下第一位外部客户，身份未披露；周四逆势 +1.9%。<br>
+  来源与时间：NaNa视频转述（待核）｜影响路径：<span class="pill p-up">利好</span> 代工叙事里程碑｜涉及：半导体/代工。
+</div>
+<p class="src">电话会窗口：无进行中电话会取到。盘后波动可能放大。</p>
+
+<h2 id="s8">八、全天 5—10 条有价值信息</h2>
+<div class="card"><b>① 美联储 10 月会议纪要「几乎全体」支持进一步加息</b>（<span class="tag-new">新增</span>）<br>来源：央广财经早报 11-20 07:02 / 环球市场播报 11-19｜关注原因：直接触发贵金属与铜油集体抛售，是本轮「流动性收缩」主驱动｜涉及：宏观/贵金属/成长股估值。</div>
+<div class="card"><b>② Anthropic 上市首日 +17.1%、史上最大 IPO</b>（新增）<br>来源：新华社/腾讯网 11-20｜关注原因：IPO 募资超 810 亿美元创纪录；上市即获 MSCI 12-01 纳入；抽流动性效应与大盘 −2% 同日共振｜涉及：AI/科技/资金面。</div>
+<div class="card"><b>③ AMD 遭 Hunterbrook 做空狙击</b>（新增）<br>来源：NaNa/视野视频转述（待核）+ 财联社英伟达报道中的出口管制语境｜关注原因：指控与列黑名单中国企业业务联系；时机选在流动性被抽走的当日｜涉及：半导体/出口管制。</div>
+<div class="card"><b>④ 医保欺诈报告发酵拖累道指</b>（延续）<br>来源：环球市场播报 11-19（周三起）｜关注原因：追索资金尚无定论，但医保板块重挫延续两日｜涉及：医疗/道指权重。</div>
+<div class="card"><b>⑤ 黄金创 14 个月新低、美元 19 个月新高</b>（新增）<br>来源：中金在线/金投网 11-19｜关注原因：黄金与股市相关性转正、与 VIX 负相关——「乱世买金」失效，实际利率是主因（同花顺 11-19 14:01）｜涉及：贵金属/宏观。</div>
+<div class="card"><b>⑥ 马斯克评黄仁勋离任</b>（新增）<br>来源：新浪特斯拉小时报 11-19 17:35 转述｜关注原因：把黄仁勋离任比作「把乔丹踢出连胜球队」；SpaceX 与特斯拉合并仍需股东批准｜涉及：特斯拉/半导体情绪。</div>
+<div class="tbc">灰底·待证实：<b>英伟达领导层风波细节</b>——「商业内宾」黄仁勋「被迫出局」的继任受益指向（11-17 报道），与官方口径不一致，单一媒体链条，<b>未证实</b>，不写入驱动逻辑。</div>
+
+<h2 id="s9">九、次日关注与风险提示</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>下一交易日关注</th><th>时点</th><th>备注</th></tr></thead>
+  <tbody>
+    <tr><td>美股周五（11-20 美东交易日）开盘情绪</td><td>北京 22:30</td><td>Anthropic 第二个交易日是 AI 板块风向标</td></tr>
+    <tr><td>美股感恩节休市</td><td>11-26（周四）</td><td>下下期触发「美股休市」分支；半日市为 11-27（周五，13:00 收盘）</td></tr>
+    <tr><td>CFTC COT 新一期</td><td>今晚（周五）美东 15:30 后</td><td>数据截至周二 11-17；当前最新为 11-13 发布（截至 11-10），COT 待更新</td></tr>
+    <tr><td>MSCI 纳入 Anthropic 生效</td><td>12-01</td><td>被动资金通道打开</td></tr>
+    <tr><td>周一 09:00 本任务口径提醒</td><td>下期</td><td>周一 09:00 对应美东周日休市——美股板块取上周五（11-20）收盘并标「已隔周末，时效为上一交易日」</td></tr>
+  </tbody>
+</table></div>
+<p><span class="pill p-var">变量</span>利率：纪要「几乎全体」支持加息——若下周数据强化，成长股估值继续压缩（观点）。</p>
+<p><span class="pill p-var">变量</span>流动性：Anthropic 抽血 + 月末窗口叠加，盘后波动可能放大（观点）。</p>
+<p><span class="pill p-var">变量</span>AI 兑现：Anthropic 首日冲高回落 + MSCI 纳入前后波动（观点）。</p>
+<p><span class="pill p-var">变量</span>医保：欺诈报告定性未明，道指权重承压延续（观点）。</p>
+<div class="verdict">次日判断（<span class="op">观点</span>，依据见上）：周五美股开盘情绪预计仍偏弱——四连阴 + VIX 30 附近 + 抛售主因（加息预期）未解除；但 Anthropic 盘前资金与英特尔 18A 类事件性利多可能带来局部对冲；风格上防御/价值抱团接近拥挤，若去杠杆进入尾声（防御补跌后），反弹窗口或在下周出现——需下周一数据验证。</div>
+
+<div class="half">━━ 下半场 · 亚太盘前（含日韩盘中实况）━━</div>
+
+<h2 id="s10">十、今晨日韩盘中（回看口径，补跑标注）</h2>
+<div class="kpis">
+  <div class="kv"><div class="k">日经 225</div><div class="v">56436.65</div><div class="s"><span class="down">−5.06%</span> 收盘（回看）· 金融界</div></div>
+  <div class="kv"><div class="k">KOSPI</div><div class="v">4869.96</div><div class="s"><span class="down">−5.21%</span> 收盘（回看）· 1月16日以来最低</div></div>
+  <div class="kv"><div class="k">KOSDAQ</div><div class="v">触发熔断</div><div class="s">卖出侧「边车」机制 · 程序化卖盘暂停5分钟</div></div>
+  <div class="kv"><div class="k">三星电子</div><div class="v"><span class="down">−7.01%</span></div><div class="s">SK海力士 −5.92%（回看）</div></div>
+</div>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>指数/个股</th><th>数值</th><th>驱动（来源时间）</th></tr></thead>
+  <tbody>
+    <tr><td>日经 225</td><td>−5.06%（收盘回看）</td><td>隔夜美股 −2%、半导体链杀跌；本周累跌超 7%、创 4 月以来新低（百家号 11-20 12:59）</td></tr>
+    <tr><td>KOSPI</td><td>−5.21%（收盘回看）</td><td>三星 −7.01%、SK电讯 −12.72%、三星电机 −12.43%；KOSDAQ 熔断（微博 13:47 / 同花顺 14:35）</td></tr>
+    <tr><td>逆势上涨</td><td>Krafton +2.74%、韩国电力 +1.58%、梅里茨金融 +1.12%</td><td>防御与内需属性（同花顺 14:35）</td></tr>
+  </tbody>
+</table></div>
+<div class="verdict">对 A股/港股的映射（<span class="op">观点</span>）：日韩 −5% 级别下跌 + 半导体权重股重挫，对 A 股开盘情绪构成显著压制（尤其半导体/消费电子链），但 A 股「基本面未变、估值更低」的相对抗跌逻辑在当日已被验证（上证 −1.23% vs 日韩 −5%）——外围流动性冲击下 A 股走的是「缩量结构分化」而非同级别崩跌。</div>
+<p class="src">⚠️ 口径说明：本节 09:00（当地 10:00）盘中值未取到（试运行补跑），上表为当日收盘回看数据，已显著标注、未冒充盘中口径。正式轮次以 09:00 附近最新盘中值呈现。</p>
+
+<h2 id="s11">十一、隔夜全球市场与对亚太的映射</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>资产</th><th>北京 09:00 前后状态</th><th>对亚太开盘的映射</th></tr></thead>
+  <tbody>
+    <tr><td>美股（美东 11-19）</td><td>标普 −2.02% 连跌六天（见上半场）</td><td>直接压制亚太风险偏好（观点）</td></tr>
+    <tr><td>欧股（11-18 收盘）</td><td>DAX −1.19% / CAC −0.85% / FTSE −1.30%</td><td>全球普跌印证，非美股单一现象</td></tr>
+    <tr><td>美元指数</td><td>103.73 高位（周三 19 个月新高）</td><td>压新兴市场货币与北向资金风险偏好（观点）</td></tr>
+    <tr><td>黄金</td><td>3724–3753 区域、14 个月新低</td><td>实际利率主导，避险逻辑失效</td></tr>
+    <tr><td>富时 A50 期指</td><td>隔夜夜盘 −1.12%（微博 11-20 早报）</td><td>A 股低开预期的直接信号</td></tr>
+    <tr><td>MSCI 亚太指数</td><td>六连跌、本周约 −7%，2020 年 3 月以来最差一周（腾讯网 12:09）</td><td>区域风险偏好极弱（回看）</td></tr>
+  </tbody>
+</table></div>
+<div class="verdict">一句话（<span class="op">观点</span>）：隔夜风险偏好全面走弱——股、金、铜、油同跌 + 美元新高，指向「鹰派利率 × 流动性收缩」的全球去杠杆阶段，亚太开盘情绪必然承压，差异只在跌幅深浅（A 股相对抗跌已验证）。</div>
+
+<h2 id="s12">十二、A股盘前重要提示（回看口径，补跑标注）</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>项</th><th>内容（来源时间）</th></tr></thead>
+  <tbody>
+    <tr><td>宏观日程</td><td>11 月 LPR 今日 09:15 公布——预期一年期/五年期维持 3.0%/3.5%（央广早报 11-20 07:02）；试运行未取到公布结果</td></tr>
+    <tr><td>指数事件</td><td>恒生指数公司 Q3 检讨结果今日宣布，成分股调整影响被动资金（央广早报）</td></tr>
+    <tr><td>外围映射</td><td>隔夜美股 −2%、A50 夜盘 −1.12%、今晨日韩深跌 → 低开压力（观点）</td></tr>
+    <tr><td>当日实际走势（回看）</td><td>上证 −1.23%（早盘杀穿 3505、放量下挫、超 4800 家飘绿）、深成指/创业板 −3%+、上证50 +0.45% 逆势（贝壳财经 17:20 / 百家号 12:59）；科创 50 昨日 +1.83%</td></tr>
+  </tbody>
+</table></div>
+<div class="verdict">A股开盘情绪判断（<span class="op">观点</span>，回看验证）：偏弱但显著分化——低开符合外围映射，但「上证 50 逆势 +0.45%、权重扛跌、题材深跌」的结构说明资金在向防御与低估值收缩；十余家机构一致口径「外围流动性扰动为主因、A 股基本面未变」（贝壳财经 17:20）。</div>
+
+<h2 id="s13">十三、港股盘前重要提示（回看口径，补跑标注）</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>项</th><th>内容（来源时间）</th></tr></thead>
+  <tbody>
+    <tr><td>日程</td><td>恒指公司 Q3 检讨结果（同上）；南向资金安排未取到</td></tr>
+    <tr><td>隔夜中概</td><td>周三普跌（新浪隔夜要闻）；周四中概表现未取到</td></tr>
+    <tr><td>当日实际（回看）</td><td>恒生指数失守 23000、恒生科技创近两年新低（百家号 11-20 12:59）</td></tr>
+  </tbody>
+</table></div>
+<div class="verdict">港股开盘情绪判断（<span class="op">观点</span>）：偏弱——恒生科技创两年新低说明科技权重受美股 AI 杀跌直接传导；与 A 股联动上，港股弹性更差、防御属性更弱（当日已验证）。</div>
+
+<h2 id="s14">十四、可能发生异动的个股提示（A股+港股）</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>名称</th><th>市场</th><th>方向</th><th>依据 / 来源时间</th><th>标记</th></tr></thead>
+  <tbody>
+    <tr><td>北方稀土</td><td>A股</td><td>偏多（波动放大）</td><td>稀土板块四连跌后反弹、午间 +2.20% 报 32.53（百家号 11-19 17:40）；美股 MP 周三 +3.13% 映射</td><td>延续提示</td></tr>
+    <tr><td>长鑫科技</td><td>A股</td><td>偏多</td><td>拟最高 50 亿元回购公司股份（财联社盘前情报 11-20 08:33）</td><td>新增</td></tr>
+    <tr><td>中国稀土 / 中稀有色</td><td>A股</td><td>波动放大</td><td>昨日盘中一度 +2.93% / +2.65%（百家号）；反弹持续性存疑（该文观点：勿当趋势反转）</td><td>延续提示</td></tr>
+    <tr><td>半导体设备（A股板块）</td><td>A股</td><td>偏空</td><td>日韩半导体权重 −5~7%、KOSDAQ 熔断的直接传导（回看：科创 50 昨日逆势 +1.83%，分化）</td><td>新增</td></tr>
+    <tr><td>港股互联网权重</td><td>港股</td><td>偏空</td><td>恒生科技创近两年新低 + 隔夜美股 AI 杀跌传导（百家号 12:59）</td><td>新增</td></tr>
+  </tbody>
+</table></div>
+<p class="src">以上为基于公开信息的异动提示，不构成个股推荐。本节在 09:00 口径下应只列盘前依据；表中「回看」行已标注为当日已验证走势。</p>
+
+<h2 id="s15">十五、昨夜今晨 5—10 条有价值信息</h2>
+<div class="card"><b>① 日韩股市收盘均跌超 5%、KOSDAQ 触发熔断</b>（新增）<br>来源：金融界 11-20 14:33 / 微博 13:47｜关注原因：边车机制（程序化卖盘暂停 5 分钟）说明抛压为程序化驱动，对 A 股半导体链情绪冲击显著。</div>
+<div class="card"><b>② 机构集体评估「A 股更抗跌」</b>（新增）<br>来源：贝壳财经采访十余家机构 11-20 17:20｜关注原因：外围流动性扰动为主因、A 股基本面未变估值更低的共识口径，支撑「相对抗跌」框架。</div>
+<div class="card"><b>③ MSCI 亚太指数本周约 −7%，2020 年 3 月以来最差一周</b>（新增）<br>来源：腾讯网 11-20 12:09｜关注原因：区域风险偏好的量化锚，下周是否止跌取决于美联储预期边际。</div>
+<div class="card"><b>④ LPR 公布窗口（预期维持）</b>（新增）<br>来源：央广早报 11-20 07:02｜关注原因：中美利差与汇率约束下的政策空间观察点；结果未取到（试运行）。</div>
+<div class="card"><b>⑤ 恒生指数公司 Q3 检讨结果今日宣布</b>（新增）<br>来源：央广早报｜关注原因：成分股调整影响被动资金流向。</div>
+<div class="card"><b>⑥ 长鑫科技拟最高 50 亿元回购</b>（新增）<br>来源：财联社盘前情报 11-20 08:33｜关注原因：存储链公司现金流自信信号。</div>
+<div class="card"><b>⑦ 黄金与比特币较年内高点均跌超 30%</b>（新增）<br>来源：微博多账号 11-20 13:00+ 转述｜关注原因：「避险资产同跌」确认流动性收缩环境。</div>
+
+<h2 id="s16">十六、今日开盘关注（回看 + 下期预告）</h2>
+<p><span class="pill p-var">变量</span>（事实）日韩盘中跌幅与 KOSDAQ 熔断——当日已验证为 A 股低开主因。</p>
+<p><span class="pill p-var">变量</span>（事实）上证 3505 得失——早盘杀穿后当日收 −1.23%，3500 整数关成为下周关键位（观点）。</p>
+<p><span class="pill p-var">变量</span>（事实→观点）LPR 结果与汇率——政策宽松预期是「相对抗跌」框架的国内对冲项。</p>
+<p><span class="pill p-var">变量</span>（观点）周五晚美股开盘（北京 22:30）——Anthropic 第二交易日 + VIX 30 附近，全球风险偏好能否止跌的分水岭。</p>
+<div class="tbc">试运行说明：本节在正式 09:00 口径下为「开盘前瞻」，本期因补跑以回看验证 + 下期预告呈现。下期（下周一 09:00）：美股板块将按规范取上周五（11-20 美东）收盘并标注「已隔周末，时效为上一交易日」。</div>
+
+<footer>
+  <p><b>数据来源</b>：新华社纽约电（美股 11-19 收盘）、财联社、央广财经早报、贝壳财经、金融界、同花顺、金投网、中金在线、网易、腾讯网、微博早报汇总、新浪财经、21 世纪经济报道、CoinMarketCap（16:32 快照）、本工作区「美股播主日更纪要」系列（B 站视频转写交叉参考，一律标「待核」）。检索工具：百度千帆 AI 搜索。腾讯自选股盘后通道未接入（适配说明见任务说明-盘后速览.md「零」节）。</p>
+  <p><b>数据说明</b>：美股收盘（美东 11-19）+ 盘后快照；日韩为当日收盘回看（补跑标注，非 09:00 盘中口径）；A股/港股为当日收盘回看（非盘前口径）；空值规则：暂无/暂未取到均如实标注；待证实仅灰底块；视频转述口径一律标「待核」。涨红跌绿（A 股习惯）。</p>
+  <p><b>试运行说明</b>：本期为链路验证试运行（首次运行，memory-盘后速览.md 不存在，本篇新建并已注明）；周四个股收盘精确值与部分口径未取到，下期正式轮次补齐。</p>
+  <p><b>免责声明</b>：本简报仅作市场信息整理与展示，不构成任何投资建议或证券咨询服务，投资有风险，决策需谨慎。再次提示：盘后报价截至北京 09:00、临近次日盘前可能变动且盘后波动可能放大；日韩为盘中非收盘口径（本篇为回看）；A股与港股为盘前提示（本篇为回看）。异动提示不构成个股推荐。</p>
+</footer>
+
+</div>
+</body>
+</html>
