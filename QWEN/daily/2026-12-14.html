@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2026-12-14 · 每日社交媒体纪要</title>
+<meta name="description" content="">
+<style>:root{
+  --bg:#08090d; --panel:#111319; --panel2:#161a23;
+  --ink:#eef1f7; --ink2:#b6bdcb; --muted:#79808f;
+  --line:#1f232e; --line2:#2a2f3d;
+  --accent:#7aa2ff; --accent2:#a78bfa;
+  --shadow:0 1px 2px rgba(0,0,0,.6), 0 14px 34px rgba(0,0,0,.34);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{
+  background:
+    radial-gradient(920px 460px at 50% -140px, rgba(122,162,255,.13), transparent 72%),
+    radial-gradient(720px 380px at 92% -60px, rgba(167,139,250,.09), transparent 72%),
+    var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",
+              "Microsoft YaHei","Segoe UI",Roboto,sans-serif;
+  font-size:15px; line-height:1.7; -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+a{color:#8fb3ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 80px}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:20;
+  background:rgba(8,9,13,.72);
+  backdrop-filter:saturate(160%) blur(16px);
+  -webkit-backdrop-filter:saturate(160%) blur(16px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.topbar .inner{
+  max-width:860px;margin:0 auto;padding:14px 20px;
+  display:flex;align-items:center;gap:12px;
+}
+.brand{font-weight:650;letter-spacing:-.01em;font-size:15px;color:#fff}
+.brand span{color:var(--muted);font-weight:400;margin-left:8px;font-size:13px}
+.topbar .spacer{flex:1}
+.count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* ---------- 页头 ---------- */
+.hero{padding:56px 0 26px}
+.hero h1{
+  font-size:32px;line-height:1.22;letter-spacing:-.025em;font-weight:700;
+  background:linear-gradient(180deg,#ffffff 12%,#c3cde6 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero p{margin-top:12px;color:var(--muted);font-size:14px;max-width:610px}
+
+/* ---------- 搜索 ---------- */
+.search{position:relative;margin:24px 0 28px}
+.search input{
+  width:100%;padding:12px 16px 12px 42px;
+  border:1px solid var(--line);border-radius:12px;background:#0d0f15;
+  font-size:14px;color:var(--ink);outline:none;
+  transition:border-color .18s, box-shadow .18s, background .18s;
+}
+.search input::placeholder{color:#5b6273}
+.search input:focus{
+  border-color:rgba(122,162,255,.55);background:#0f1219;
+  box-shadow:0 0 0 4px rgba(122,162,255,.10);
+}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.45;color:#7d8698}
+
+/* ---------- 列表 ---------- */
+.list{display:flex;flex-direction:column;gap:12px}
+.card{
+  display:block;background:linear-gradient(180deg,var(--panel2),var(--panel));
+  border:1px solid var(--line);
+  border-radius:var(--radius);padding:18px 20px;
+  box-shadow:var(--shadow);transition:transform .16s, box-shadow .16s, border-color .16s;
+}
+.card:hover{
+  transform:translateY(-1px);
+  border-color:rgba(122,162,255,.38);
+  box-shadow:0 2px 4px rgba(0,0,0,.5), 0 16px 40px rgba(0,0,0,.45);
+  text-decoration:none;
+}
+.card-head{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
+.card-date{font-size:17px;font-weight:650;letter-spacing:-.01em;color:#fff}
+.card-week{font-size:12px;color:var(--muted)}
+.card-summary{
+  font-size:13px;color:var(--ink2);margin:-4px 0 12px;
+  padding-left:11px;border-left:2px solid rgba(122,162,255,.45);
+}
+.rows{display:flex;flex-direction:column;gap:9px}
+.row{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.6}
+.dot{
+  width:7px;height:7px;border-radius:50%;margin-top:8px;flex:0 0 auto;
+}
+.row .who{font-weight:600;flex:0 0 auto;min-width:66px;font-size:13px}
+.row .txt{color:var(--ink2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* ---------- 详情 ---------- */
+.back{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:13px;color:var(--muted);margin:26px 0 18px;
+}
+.back:hover{color:var(--ink);text-decoration:none}
+.article{background:linear-gradient(180deg,var(--panel2),var(--panel));
+  border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:34px 36px}
+.article .kicker{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#8fb3ff;font-weight:650;opacity:.9}
+.article h1{font-size:27px;letter-spacing:-.02em;margin:8px 0 6px;font-weight:700;color:#fff}
+.article .sub{color:var(--muted);font-size:13px}
+.article .lead{
+  margin:20px 0 6px;padding:14px 16px;background:rgba(122,162,255,.06);
+  border:1px solid rgba(122,162,255,.16);border-radius:12px;
+  font-size:14px;color:#c8d2e6;
+}
+
+.person{margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
+.person:first-of-type{border-top:none;padding-top:6px}
+.person-head{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+.bar{width:3px;height:17px;border-radius:2px}
+.person-head h2{font-size:16.5px;font-weight:650;letter-spacing:-.01em;color:#fff}
+.person .body p{margin:10px 0;color:var(--ink2)}
+.person .body ul{margin:10px 0 10px 4px;padding-left:16px}
+.person .body li{margin:7px 0;color:var(--ink2)}
+.person .body li::marker{color:#4d5668}
+.person .body blockquote{
+  margin:14px 0;padding:13px 16px;border-left:3px solid var(--pc,#3a4152);
+  background:linear-gradient(90deg,rgba(255,255,255,.07),rgba(255,255,255,.035));
+  border-radius:0 10px 10px 0;color:#f2f5fb;
+  font-size:14.8px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.03);
+}
+.person .body blockquote p{margin:0;color:#f2f5fb}
+.person .body h3{font-size:14px;font-weight:650;margin:18px 0 6px;color:var(--ink)}
+.person .body code{
+  background:rgba(255,255,255,.07);padding:1px 5px;border-radius:5px;
+  font-size:12.5px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#dbe3f5;
+}
+.person .body hr{border:none;border-top:1px solid var(--line);margin:18px 0}
+
+/* ---------- 上下篇 ---------- */
+.pager{display:flex;gap:12px;margin-top:26px}
+.pager a{
+  flex:1;background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;font-size:13px;color:var(--ink2);
+  box-shadow:var(--shadow);transition:border-color .16s, background .16s;
+}
+.pager a:hover{border-color:rgba(122,162,255,.35);background:var(--panel2);text-decoration:none}
+.pager .k{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+
+footer{margin-top:44px;text-align:center;font-size:12px;color:#5f6675}
+
+@media (max-width:600px){
+  .wrap{padding:0 16px 60px}
+  .hero{padding:36px 0 20px}
+  .hero h1{font-size:25px}
+  .article{padding:24px 20px}
+  .article h1{font-size:22px}
+  .row .who{min-width:52px}
+}
+
+/* 窄屏顶栏：副标题会让日期被挤到第二行，退到 480px 以下直接收起 */
+.brand{white-space:nowrap}
+.count{white-space:nowrap}
+@media (max-width:480px){
+  .brand span{display:none}
+  .brand{font-size:14px}
+  .count{font-size:11.5px}
+  .topbar .inner{gap:8px;padding:12px 16px}
+}
+</style>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"3RinvHjJ4TLb1Tpu",ck:"3RinvHjJ4TLb1Tpu",autoTrack:true,hashMode:true})</script>
+</head>
+<body>
+<div class="topbar"><div class="inner">
+  <div class="brand">每日社交媒体纪要<span>5 位关注对象</span></div>
+  <div class="spacer"></div><div class="count">2026-12-14</div>
+</div></div>
+<div class="wrap">
+  <a class="back" href="../index.html">← 返回目录</a>
+  <article class="article">
+    <div class="kicker">Daily Brief</div>
+    <h1>2026-12-14</h1>
+    <div class="sub">星期一</div>
+    <div class="lead">联储鹰派加息25bp，AI融资忧虑致周跌，纳指周-2.56%</div>
+    <section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>市场速览</h2></div><div class="body"><blockquote><p>美股周五（12/11）止跌反弹但整周下跌，主线是联储鹰派加息、AI 融资忧虑与油价暴跌</p></blockquote>
+<ul><li>S&amp;P 500 收 7,066.17（+0.28%，周-3.16%）；纳指 23,587.96（+1.09%，周-2.56%）；道指 48,993.88（-0.31%，周-3.27%）</li><li>VIX 23.29（-11.21%）；10年期美债 4.883%；美元指数 105.44</li><li>黄金 $3,731.42（+0.20%）；WTI $76.95（-6.06%）、Brent $82.74（-8.25%）；比特币约 $48,000</li><li>恒生 22,227.41（-0.88%）；上证 3,629.10（-0.65%）、深成 10,684.36（-1.03%）、沪深300 3,989.75</li></ul></div></section><section class="person" style="--pc:#fcd34d"><div class="person-head"><span class="bar" style="background:#fcd34d;box-shadow:0 0 12px #fcd34d"></span><h2>重要新闻</h2></div><div class="body"><blockquote><p>联储加息与2027鹰派指引、Nvidia 财报延迟调查、AI 融资模式疑虑、油价暴跌四线并行</p></blockquote>
+<p><strong>1. 联储 12/9 加息 25bp 至 4.00%–4.25%，点阵图暗示 2027 继续加息</strong> FOMC 12-0 一致通过加息25bp（年内第二次），新主席 Kevin Warsh 称此举"移除了部分宽松"，并表示相信联储能在不伤及劳动力市场的情况下把通胀压回目标。2027 点阵图偏向进一步加息，市场对降息的期待落空。11月非农减少6,000人，失业率4.0%。 影响：压制成长股估值，是本周美股承压的主因。 原文：（Advisor Perspectives 12/09） <a href="https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026" target="_blank" rel="noopener">查看原帖 ↗</a></p>
+<p><strong>2. Nvidia 10-Q 延迟 + 内部控制重大缺陷 + 董事会调查黄仁勋</strong> Nvidia 12/4 提交 12b-25 延迟申报，无法按时提交截至10/25季度的10-Q，原因是董事会（11/8启动）对 CEO 黄仁勋与 Megaspeed 前高管关系的调查，以及内部财务报告控制存在重大缺陷。10-Q 截止日为12/9。通用律代表与黄仁勋就"何时知晓停止 Megaspeed 销售计划"的说法矛盾（CNBC）。 影响：AI 芯片龙头治理与合规风险上升，压制 NVDA 及 AI 板块。 原文：（StockTitan） <a href="https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026" target="_blank" rel="noopener">查看原帖 ↗</a></p>
+<p><strong>3. AI 融资模式忧虑引发整周抛售</strong> 本周市场主跌因是投资者对"AI 建设如何融资"的担忧，叠加联储鹰派。CoreWeave 等重资本支出 AI 公司的融资可持续性受质疑，科技股承压。纳指周-2.56%。 影响：AI 资本开支与算力租赁模式遭遇重新定价。 原文：（VistaPGlobal 12/11） <a href="https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week" target="_blank" rel="noopener">查看原帖 ↗</a></p>
+<p><strong>4. 油价单日暴跌：WTI -6.06%、Brent -8.25%</strong> WTI 收 $76.95（-6.06%），Brent $82.74（-8.25%），因供给与需求预期转弱。油价回落缓解通胀压力但反映需求担忧。 影响：利空能源股、利好航空/消费，缓解通胀但映射需求疲弱。 原文：（CEO Economy 12/11） <a href="https://ceoeconomy.com/article/markets-wrap-2026-12-11" target="_blank" rel="noopener">查看原帖 ↗</a></p>
+<p><strong>5. 中国中央经济工作会议定调：2027 更积极有效财政政策</strong> 12/10-11 会议，习近平出席讲话，称经济实现"十五五"良好开局，对2027年定调"更加积极有为的财政政策"并强调稳增长。 影响：利好人民币资产与 A 股情绪。 原文：（Admiral Markets 12/11） <a href="https://admiralmarkets.com/education/articles/fundamental-analysys/central-economic-work-conference-2026" target="_blank" rel="noopener">查看原帖 ↗</a></p>
+<p><strong>6. WSJ：巴菲特逝世或使伯克希尔更易受激进投资者影响</strong> WSJ 报道，沃伦·巴菲特的离世可能让伯克希尔哈撒韦面临更多激进投资者施压。此话题在本周财经界引发讨论。 影响：伯克希尔治理结构受关注，价值股情绪面受扰动。 原文：（Reuters/CNBC 汇总 12/12） <a href="https://www.1stheadlines.com/business" target="_blank" rel="noopener">查看原帖 ↗</a></p></div></section><section class="person" style="--pc:#a5b4fc"><div class="person-head"><span class="bar" style="background:#a5b4fc;box-shadow:0 0 12px #a5b4fc"></span><h2>人物观点</h2></div><div class="body"><blockquote><p>14 人中 8 人有 24h 内确认动态；其余按规则标注</p></blockquote>
+<h3>Elon Musk（@elonmusk）</h3>
+<p>24h 内有帖（12/14 02:44 UTC 起）。12/13-14 期间频繁转发 Tesla FSD V15.1.1 2026 Holiday Update 相关内容（含 Grok Bot、Santa Mode 等），12/12 曾发帖"买东西前先问 Grok，能立刻省下几千美元"（48.2M 浏览量）。 影响：持续为 Tesla 自动驾驶与 Grok 产品造势。 来源：（12/12） <a href="https://x.com/elonmusk/status/2131804590106431526" target="_blank" rel="noopener">查看原文 ↗</a></p>
+<h3>Sam Altman（@sama）</h3>
+<p>24h 内无可靠新言论（最后一条 12/12 21:56 UTC 转帖"enjoy!"，超24h窗口）。 来源：（12/12） <a href="https://x.com/sama/status/2131815797458923800" target="_blank" rel="noopener">查看原文 ↗</a></p>
+<h3>Cathie Wood（@CathieDWood）</h3>
+<p>24h 内有帖（12/13 16:37 UTC）：发布"True talent is treasure."。 影响：无具体市场指向，属个人感悟。 来源：（12/13） <a href="https://x.com/CathieDWood/status/2132153018305097800" target="_blank" rel="noopener">查看原文 ↗</a></p>
+<h3>Dario Amodei（@DarioAmodei）</h3>
+<p>24h 内无可靠新言论（最后一条 12/08 21:07 UTC 谈州 AI 安全法案）。本周为 TIME 2026 年度人物。 来源：（12/08） <a href="https://x.com/DarioAmodei/status/2130409054237298715" target="_blank" rel="noopener">查看原文 ↗</a></p>
+<h3>Andrej Karpathy（@karpathy）</h3>
+<p>24h 内无可靠新言论（最后一条可确认帖为 2026 年初，长期低活跃）。</p>
+<h3>Jensen Huang（@JensenHuang）</h3>
+<p>X 账号 24h 内无新帖（最后活动 10/26），按规则采用官方稿替代：NVIDIA 12/9 延迟 10-Q 申报并披露内部控制重大缺陷，董事会调查持续；黄仁勋同意至 FY2028 每年 $1 基础年薪，放弃高达 $1.89 亿未归属股票（来源：官方稿/新闻稿，12/10）。12/2-3 曾出席国会听证。 来源：（官方稿 11/08） <a href="https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors" target="_blank" rel="noopener">查看原文 ↗</a></p>
+<h3>Ray Dalio（@RayDalio）</h3>
+<p>24h 内有帖（12/14 01:48 UTC）："若双方地位对等，争论是合适的；但若一方显然更有知识，知识较少者应以学生姿态向知识较丰者请教……"（principle of the day）。 来源：（12/14） <a href="https://x.com/RayDalio/status/2132291547328901369" target="_blank" rel="noopener">查看原文 ↗</a></p>
+<h3>David Sacks（@DavidSacks）</h3>
+<p>24h 内无可靠新言论（最后一条 12/12 16:34 UTC，超出24h窗口）。12/12 曾发帖称 Hugging Face"并非被开放模型攻击，而是被闭源模型攻击"。 来源：（12/12） <a href="https://x.com/DavidSacks/status/2131789822461370401" target="_blank" rel="noopener">查看原文 ↗</a></p>
+<h3>Steve Joseph Burns（@sjosephburns）</h3>
+<p>24h 内有帖（12/14 08:33 UTC）：分享"5 Books Charlie Munger Says Build Wiser Thinkers Than Any Classroom"文章。 来源：（12/14） <a href="https://x.com/SJosephBurns/status/2132393565154050296" target="_blank" rel="noopener">查看原文 ↗</a></p>
+<h3>Brian Shannon（@alphatrends）</h3>
+<p>24h 内有帖（12/13 22:45 UTC）：发布"End of Week Video"笔记，分析截至12/11当周 $SPY $QQQ $SMH $IWM $XBI $NVDA $MSFT $ANT 等标的市场。 来源：（12/13） <a href="https://x.com/alphatrends/status/2132245602394419521" target="_blank" rel="noopener">查看原文 ↗</a></p>
+<h3>Liz Ann Sonders（@lizannsonders）</h3>
+<p>24h 内无可靠新言论（最后一条 12/11 17:39 UTC，超出窗口）。</p>
+<h3>Brian Feroldi（@brianferoldi）</h3>
+<p>24h 内有帖（12/14 01:10 UTC）："Time Value of Money"（货币时间价值）概念帖。 来源：（12/14） <a href="https://x.com/BrianFeroldi/status/2132281981052280862" target="_blank" rel="noopener">查看原文 ↗</a></p>
+<h3>Amit Is Investing（@amitisinvesting）</h3>
+<p>24h 内无可靠新言论（最后一条 12/12 21:24 UTC，超出窗口）。</p>
+<h3>Serenity / Serenity Research（@aleabitoreddit）</h3>
+<p>24h 内有帖（12/14 08:11 UTC）："我在等2027年分享新一轮信息发现周期……认为各行业会先出现 OpenAI 下游赢家，如生物科技的 Chai Discovery/Isomorphic Labs、机器人的 Unitree/Physical Intelligence（举例）；但上游瓶颈动态则略有不同。" 来源：（12/14） <a href="https://x.com/aleabitoreddit/status/2132387979599712460" target="_blank" rel="noopener">查看原文 ↗</a></p></div></section><section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>港股与 A 股</h2></div><div class="body"><blockquote><p>12/11 港股 A 股均随亚洲市场回落，AI 硬件承压但车/消费因政策走强</p></blockquote>
+<ul><li>恒生 22,227.41（-0.88%），盘中一度跌破22,000；AI 硬件、黄金、有色承压，汽车与消费股因北京政策表态逆势走强</li><li>上证 3,629.10（-0.65%）、深成 10,684.36（-1.03%）、沪深300 3,989.75；两市成交约1.72万亿元</li><li>12/10-11 中央经济工作会议定调2027"更积极有为财政政策"，利好 A 股年末情绪</li></ul></div></section><section class="person" style="--pc:#fdba74"><div class="person-head"><span class="bar" style="background:#fdba74;box-shadow:0 0 12px #fdba74"></span><h2>数据获取说明</h2></div><div class="body"><ul><li>获取时间：2026-12-14 16:30 Asia/Shanghai（美股/港股 12/11 收盘数据）</li><li>行情来源：Tavily API（portfolio-terminal、macrotends、tradingeconomics、Xinhua 等交叉核对）</li><li>X 言论：x.com 主页 SSR + Snowflake 时间戳反推 + fxtwitter API 逐条核实，仅采用作者本人原帖</li><li>局限：web_search/Tavily CLI 在本环境不可用，改用 Tavily API 直连；比特币收盘价区间 $46,800–48,000 待核实精确值；CSI300 收盘点位 3,989.75 待与官方核对</li></ul></div></section>
+  </article>
+  <div class="pager"><a href="2026-12-13.html"><span class="k">← 更早</span>2026-12-13</a><span></span></div>
+  <footer>生成于 2026-12-14 08:39</footer>
+</div>
+</body>
+</html>
