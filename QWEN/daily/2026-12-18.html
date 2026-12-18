@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2026-12-18 · 每日社交媒体纪要</title>
+<meta name="description" content="">
+<style>:root{
+  --bg:#08090d; --panel:#111319; --panel2:#161a23;
+  --ink:#eef1f7; --ink2:#b6bdcb; --muted:#79808f;
+  --line:#1f232e; --line2:#2a2f3d;
+  --accent:#7aa2ff; --accent2:#a78bfa;
+  --shadow:0 1px 2px rgba(0,0,0,.6), 0 14px 34px rgba(0,0,0,.34);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{
+  background:
+    radial-gradient(920px 460px at 50% -140px, rgba(122,162,255,.13), transparent 72%),
+    radial-gradient(720px 380px at 92% -60px, rgba(167,139,250,.09), transparent 72%),
+    var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",
+              "Microsoft YaHei","Segoe UI",Roboto,sans-serif;
+  font-size:15px; line-height:1.7; -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+a{color:#8fb3ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 80px}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:20;
+  background:rgba(8,9,13,.72);
+  backdrop-filter:saturate(160%) blur(16px);
+  -webkit-backdrop-filter:saturate(160%) blur(16px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.topbar .inner{
+  max-width:860px;margin:0 auto;padding:14px 20px;
+  display:flex;align-items:center;gap:12px;
+}
+.brand{font-weight:650;letter-spacing:-.01em;font-size:15px;color:#fff}
+.brand span{color:var(--muted);font-weight:400;margin-left:8px;font-size:13px}
+.topbar .spacer{flex:1}
+.count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* ---------- 页头 ---------- */
+.hero{padding:56px 0 26px}
+.hero h1{
+  font-size:32px;line-height:1.22;letter-spacing:-.025em;font-weight:700;
+  background:linear-gradient(180deg,#ffffff 12%,#c3cde6 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero p{margin-top:12px;color:var(--muted);font-size:14px;max-width:610px}
+
+/* ---------- 搜索 ---------- */
+.search{position:relative;margin:24px 0 28px}
+.search input{
+  width:100%;padding:12px 16px 12px 42px;
+  border:1px solid var(--line);border-radius:12px;background:#0d0f15;
+  font-size:14px;color:var(--ink);outline:none;
+  transition:border-color .18s, box-shadow .18s, background .18s;
+}
+.search input::placeholder{color:#5b6273}
+.search input:focus{
+  border-color:rgba(122,162,255,.55);background:#0f1219;
+  box-shadow:0 0 0 4px rgba(122,162,255,.10);
+}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.45;color:#7d8698}
+
+/* ---------- 列表 ---------- */
+.list{display:flex;flex-direction:column;gap:12px}
+.card{
+  display:block;background:linear-gradient(180deg,var(--panel2),var(--panel));
+  border:1px solid var(--line);
+  border-radius:var(--radius);padding:18px 20px;
+  box-shadow:var(--shadow);transition:transform .16s, box-shadow .16s, border-color .16s;
+}
+.card:hover{
+  transform:translateY(-1px);
+  border-color:rgba(122,162,255,.38);
+  box-shadow:0 2px 4px rgba(0,0,0,.5), 0 16px 40px rgba(0,0,0,.45);
+  text-decoration:none;
+}
+.card-head{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
+.card-date{font-size:17px;font-weight:650;letter-spacing:-.01em;color:#fff}
+.card-week{font-size:12px;color:var(--muted)}
+.card-summary{
+  font-size:13px;color:var(--ink2);margin:-4px 0 12px;
+  padding-left:11px;border-left:2px solid rgba(122,162,255,.45);
+}
+.rows{display:flex;flex-direction:column;gap:9px}
+.row{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.6}
+.dot{
+  width:7px;height:7px;border-radius:50%;margin-top:8px;flex:0 0 auto;
+}
+.row .who{font-weight:600;flex:0 0 auto;min-width:66px;font-size:13px}
+.row .txt{color:var(--ink2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* ---------- 详情 ---------- */
+.back{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:13px;color:var(--muted);margin:26px 0 18px;
+}
+.back:hover{color:var(--ink);text-decoration:none}
+.article{background:linear-gradient(180deg,var(--panel2),var(--panel));
+  border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:34px 36px}
+.article .kicker{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#8fb3ff;font-weight:650;opacity:.9}
+.article h1{font-size:27px;letter-spacing:-.02em;margin:8px 0 6px;font-weight:700;color:#fff}
+.article .sub{color:var(--muted);font-size:13px}
+.article .lead{
+  margin:20px 0 6px;padding:14px 16px;background:rgba(122,162,255,.06);
+  border:1px solid rgba(122,162,255,.16);border-radius:12px;
+  font-size:14px;color:#c8d2e6;
+}
+
+.person{margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
+.person:first-of-type{border-top:none;padding-top:6px}
+.person-head{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+.bar{width:3px;height:17px;border-radius:2px}
+.person-head h2{font-size:16.5px;font-weight:650;letter-spacing:-.01em;color:#fff}
+.person .body p{margin:10px 0;color:var(--ink2)}
+.person .body ul{margin:10px 0 10px 4px;padding-left:16px}
+.person .body li{margin:7px 0;color:var(--ink2)}
+.person .body li::marker{color:#4d5668}
+.person .body blockquote{
+  margin:14px 0;padding:13px 16px;border-left:3px solid var(--pc,#3a4152);
+  background:linear-gradient(90deg,rgba(255,255,255,.07),rgba(255,255,255,.035));
+  border-radius:0 10px 10px 0;color:#f2f5fb;
+  font-size:14.8px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.03);
+}
+.person .body blockquote p{margin:0;color:#f2f5fb}
+.person .body h3{font-size:14px;font-weight:650;margin:18px 0 6px;color:var(--ink)}
+.person .body code{
+  background:rgba(255,255,255,.07);padding:1px 5px;border-radius:5px;
+  font-size:12.5px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#dbe3f5;
+}
+.person .body hr{border:none;border-top:1px solid var(--line);margin:18px 0}
+
+/* ---------- 上下篇 ---------- */
+.pager{display:flex;gap:12px;margin-top:26px}
+.pager a{
+  flex:1;background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;font-size:13px;color:var(--ink2);
+  box-shadow:var(--shadow);transition:border-color .16s, background .16s;
+}
+.pager a:hover{border-color:rgba(122,162,255,.35);background:var(--panel2);text-decoration:none}
+.pager .k{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+
+footer{margin-top:44px;text-align:center;font-size:12px;color:#5f6675}
+
+@media (max-width:600px){
+  .wrap{padding:0 16px 60px}
+  .hero{padding:36px 0 20px}
+  .hero h1{font-size:25px}
+  .article{padding:24px 20px}
+  .article h1{font-size:22px}
+  .row .who{min-width:52px}
+}
+
+/* 窄屏顶栏：副标题会让日期被挤到第二行，退到 480px 以下直接收起 */
+.brand{white-space:nowrap}
+.count{white-space:nowrap}
+@media (max-width:480px){
+  .brand span{display:none}
+  .brand{font-size:14px}
+  .count{font-size:11.5px}
+  .topbar .inner{gap:8px;padding:12px 16px}
+}
+</style>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"3RinvHjJ4TLb1Tpu",ck:"3RinvHjJ4TLb1Tpu",autoTrack:true,hashMode:true})</script>
+</head>
+<body>
+<div class="topbar"><div class="inner">
+  <div class="brand">每日社交媒体纪要<span>市场速览 · 重要新闻 · 人物观点 · 港股与 A 股</span></div>
+  <div class="spacer"></div><div class="count">2026-12-18</div>
+</div></div>
+<div class="wrap">
+  <a class="back" href="../index.html">← 返回目录</a>
+  <article class="article">
+    <div class="kicker">Daily Brief</div>
+    <h1>2026-12-18</h1>
+    <div class="sub">星期五</div>
+    <div class="lead">美股暴涨科技领涨，霍尔木兹油轮袭击推油价，美联储维持鹰派</div>
+    <section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>市场速览</h2></div><div class="body"><blockquote><p>12月17日美股三大指数齐涨，英伟达领涨科技股，市场消化霍尔木兹海峡油轮袭击带来的油价跳升与美联储鹰派背景。</p></blockquote>
+<ul><li>标普500收于7196.60（+3.19%），道指收于48973.79（+2.21%），纳指收于24420.18（+4.14%），罗素2000报2667.86。</li><li>原油大涨4%：布伦特收89.66美元（+4.04%），WTI收81.51美元（+4.05%）。</li><li>美元指数突破106、10年期美债收益率约4.85-4.90%、黄金约3659美元、比特币约45774美元（+7%）。</li><li>港股恒指收21896.48（-0.27%），A股沪指收3616.04（-0.17%）。</li></ul></div></section><section class="person" style="--pc:#fcd34d"><div class="person-head"><span class="bar" style="background:#fcd34d;box-shadow:0 0 12px #fcd34d"></span><h2>重要新闻</h2></div><div class="body"><blockquote><p>英伟达单日暴涨11.75%，AI芯片需求预期重燃带动纳指涨超4%；霍尔木兹油轮遇袭推升油价；美联储维持12月9日加息25基点的鹰派路径。</p></blockquote>
+<ul><li><strong>英伟达收涨11.75%至137.77美元</strong>：报道称Anthropic正与高盛、Apollo、黑石洽谈约170亿美元债务融资以采购英伟达芯片（属英伟达5000亿美元AI基建融资计划下首笔），叠加云商业模式报告，AI芯片需求预期重燃，纳指单日大涨4.14%。</li></ul>
+<p>  原文：<a href="https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html" target="_blank" rel="noopener">查看原帖 ↗</a></p>
+<ul><li><strong>原油大涨4%</strong>：伊朗伊斯兰革命卫队（IRGC）称4艘油轮在霍尔木兹海峡附近爆炸起火，市场担忧海湾原油运输受阻。布伦特涨4.04%至89.66美元，WTI涨4.05%至81.51美元。</li></ul>
+<p>  原文：<a href="https://www.nationthailand.com/news/world/40074764" target="_blank" rel="noopener">查看原帖 ↗</a></p>
+<ul><li><strong>美联储鹰派背景</strong>：12月9日美联储在主席Kevin Warsh主持下加息25基点至4.00%-4.25%（年内第二次加息），核心CPI三个月年化3.7%、核心PCE 3.8%，通胀顽固令2027年路径偏紧。</li></ul>
+<p>  原文：<a href="https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html" target="_blank" rel="noopener">查看原帖 ↗</a></p>
+<ul><li><strong>美光（Micron）财报超预期</strong>：12月17日盘后公布财季Q1营收与EPS创纪录且超指引上限，公司称AI推动存储需求结构性增长、行业供给受限，预计Q2再创纪录。</li></ul>
+<p>  原文：<a href="https://investors.micron.com/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf" target="_blank" rel="noopener">查看原帖 ↗</a></p>
+<ul><li><strong>中美芯片出口预期回暖</strong>：特朗普与习近平会晤后，美方愿更多对华出口芯片，金融媒体称这缓解了英伟达对华出口限制的担忧。</li></ul>
+<p>  原文：<a href="https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-17-2026" target="_blank" rel="noopener">查看原帖 ↗</a></p>
+<ul><li><strong>Lutnick参议院听证</strong>：商务部长Howard Lutnick就英伟达芯片出口在参议院银行业委员会作证，Elizabeth Warren称此举呼应此前英伟达CEO黄仁勋受到的审视。</li></ul>
+<p>  原文：<a href="https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075" target="_blank" rel="noopener">查看原帖 ↗</a></p></div></section><section class="person" style="--pc:#a5b4fc"><div class="person-head"><span class="bar" style="background:#a5b4fc;box-shadow:0 0 12px #a5b4fc"></span><h2>人物观点</h2></div><div class="body"><h3>Elon Musk (@elonmusk)</h3>
+<ul><li>12月17日发帖："Looks like @USTreasury will most likely distribute the shares on Tuesday"，确认SpaceX股份将在圣诞节前几天分配至儿童账户，帖子浏览超650万。</li><li>来源类型：X原帖；原文：<a href="https://x.com/elonmusk/status/2133420759271997677" target="_blank" rel="noopener">链接 ↗</a></li></ul>
+<h3>Sam Altman (@sama)</h3>
+<ul><li>24h内无可靠新言论（X主页无法从本环境抓取，聚合源显示最新原帖早于12月17日）。</li></ul>
+<h3>Cathie Wood (@CathieDWood)</h3>
+<ul><li>24h内无可靠新言论。12月中旬ARK最新交易为加仓SpaceX/AMD/CoreWeave、削减英伟达并押注基因编辑与Absci，但均早于12月17日，未纳入。</li><li>原文：<a href="https://www.instagram.com/popular/cathie-wood?hl=en" target="_blank" rel="noopener">链接 ↗</a></li></ul>
+<h3>Dario Amodei (@DarioAmodei)</h3>
+<ul><li>24h内无可靠新言论（最新为12月13日60分钟访谈，早于24h窗口）。背景：Anthropic正洽谈约170亿美元债务融资采购英伟达芯片，12月17日股价约134.77美元。</li></ul>
+<h3>Andrej Karpathy (@karpathy)</h3>
+<ul><li>12月发布关于"agentic coding从占工作20%升至80%、为20年工作流最大变化"的观察（日期未精确锚定在24h内，标注为12月中旬）。</li><li>来源类型：X原帖转述；原文：<a href="https://medium.com/@theaiworkshop111/andrej-karpathy-spent-20-years-writing-code-then-december-happened-d4e80fcfd667" target="_blank" rel="noopener">链接 ↗</a></li></ul>
+<h3>Jensen Huang (@JensenHuang)</h3>
+<ul><li>黄仁勋本人极少发帖，本日无可靠X言论。以英伟达官方/听证会背景替代：12月17日英伟达因AI芯片需求预期大涨11.75%，CEO黄仁勋早前被卷入传闻风波，NBC称其受到国会审视。</li><li>来源类型：官方稿/听证会背景；原文：<a href="https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075" target="_blank" rel="noopener">链接 ↗</a></li></ul>
+<h3>Ray Dalio (@RayDalio)</h3>
+<ul><li>12月17日就其儿子DeVon Dalio的意外离世发帖："It was like a bomb went off that tore my wife and I and our family up"（"如同炸弹爆炸撕碎了我和家人的生活"），被Fox Business等报道。</li><li>来源类型：LinkedIn/X原帖转述；原文：<a href="https://www.foxbusiness.com/lifestyle/ray-devon-dalio-death-linkedin" target="_blank" rel="noopener">链接 ↗</a></li></ul>
+<h3>David Sacks (@DavidSacks)</h3>
+<ul><li>12月17日就Anthropic新的AI对齐论文发帖，称其为"WokeAI"；LinkedIn Pulse文章引用并讨论该帖。</li><li>来源类型：X原帖转述；原文：<a href="https://www.linkedin.com/pulse/agi-milestone-achieved-o3-almost-future-us-ai-policy-6-arora-ph-d--jgrec" target="_blank" rel="noopener">链接 ↗</a></li></ul>
+<h3>Steve Joseph Burns (@sjosephburns)</h3>
+<ul><li>12月17日发帖："$AVGO is back over the 200-day moving ave…"（AVGO重回200日均线上方），并转发Cramer"美股严重超卖"的评论。</li><li>来源类型：X原帖；原文：<a href="https://x.com/SJosephBurns/status/2133573553777700984" target="_blank" rel="noopener">链接 ↗</a></li></ul>
+<h3>Amit Is Investing (@amitisinvesting)</h3>
+<ul><li>12月17日19:38发帖："anyway, $NVDA +11% today!"，约9万浏览，呼应英伟达当日大涨。</li><li>来源类型：X原帖；原文：<a href="https://x.com/amitisinvesting/status/2133648061947871423" target="_blank" rel="noopener">链接 ↗</a></li></ul></div></section><section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>港股与 A 股</h2></div><div class="body"><blockquote><p>港股与A股12月17日小幅收跌，未跟随隔夜美股大涨，整体偏观望。</p></blockquote>
+<ul><li>恒生指数收21896.48（-0.27%），恒生科技指数约3547点（-0.3%）。</li><li>沪指收3616.04（-0.17%），沪深300收3992.54（-0.07%）；个股中工业富联+2.41%、中际旭创+2.92%逆势上涨。</li><li>原文：<a href="https://www.hsi.com.hk" target="_blank" rel="noopener">https://www.hsi.com.hk</a> ；<a href="https://tradingeconomics.com/china/stock-market" target="_blank" rel="noopener">链接 ↗</a></li></ul>
+<hr>
+<p>数据获取时间：2026-12-18（北京），覆盖过去24小时（12月17日）。来源为CNBC/Yahoo Finance、Reuters系转述、TheStreet、Trading Economics等公开网络检索；X（Twitter）主页在本环境受登录墙限制无法直接抓取，人物言论时间以Tavily聚合源与fxtwitter账号信息为准（账号handle均已核对）。数字（点位、涨跌幅、金额）与来源一致，个别盘中数据波动以来源为准，未能交叉印证的已标注。X新增6人中Brian Shannon、Liz Ann Sonders、Brian Feroldi、Serenity Research（@aleabitoreddit）24h内无可靠新言论，按要求未写空节。</p></div></section>
+  </article>
+  <div class="pager"><a href="2026-12-17.html"><span class="k">← 更早</span>2026-12-17</a><span></span></div>
+  <footer>生成于 2026-12-18 06:08</footer>
+</div>
+</body>
+</html>
