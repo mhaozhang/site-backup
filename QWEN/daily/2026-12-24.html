@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2026-12-24 · 每日社交媒体纪要</title>
+<meta name="description" content="道指首破5万点，美中贸易休战延长，核心PCE超预期">
+<style>:root{
+  --bg:#08090d; --panel:#111319; --panel2:#161a23;
+  --ink:#eef1f7; --ink2:#b6bdcb; --muted:#79808f;
+  --line:#1f232e; --line2:#2a2f3d;
+  --accent:#7aa2ff; --accent2:#a78bfa;
+  --shadow:0 1px 2px rgba(0,0,0,.6), 0 14px 34px rgba(0,0,0,.34);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{
+  background:
+    radial-gradient(920px 460px at 50% -140px, rgba(122,162,255,.13), transparent 72%),
+    radial-gradient(720px 380px at 92% -60px, rgba(167,139,250,.09), transparent 72%),
+    var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",
+              "Microsoft YaHei","Segoe UI",Roboto,sans-serif;
+  font-size:15px; line-height:1.7; -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+a{color:#8fb3ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 80px}
+.topbar{
+  position:sticky;top:0;z-index:20;
+  background:rgba(8,9,13,.72);
+  backdrop-filter:saturate(160%) blur(16px);
+  -webkit-backdrop-filter:saturate(160%) blur(16px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.topbar .inner{
+  max-width:860px;margin:0 auto;padding:14px 20px;
+  display:flex;align-items:center;gap:12px;
+}
+.brand{font-weight:650;letter-spacing:-.01em;font-size:15px;color:#fff}
+.brand span{color:var(--muted);font-weight:400;margin-left:8px;font-size:13px}
+.topbar .spacer{flex:1}
+.count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hero{padding:56px 0 26px}
+.hero h1{
+  font-size:32px;line-height:1.22;letter-spacing:-.025em;font-weight:700;
+  background:linear-gradient(180deg,#ffffff 12%,#c3cde6 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero p{margin-top:12px;color:var(--muted);font-size:14px;max-width:610px}
+.search{position:relative;margin:24px 0 28px}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search input{
+  width:100%;padding:12px 14px 12px 40px;font-size:14px;
+  background:var(--panel);color:var(--ink);
+  border:1px solid var(--line);border-radius:12px;outline:none;
+}
+.search input:focus{border-color:var(--line2);box-shadow:0 0 0 3px rgba(122,162,255,.12)}
+.list{display:flex;flex-direction:column;gap:14px}
+.card{
+  display:block;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:18px 20px;transition:transform .15s ease,border-color .15s ease;
+}
+.card:hover{transform:translateY(-2px);border-color:var(--line2)}
+.card-head{display:flex;align-items:baseline;gap:10px}
+.card-date{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.card-week{font-size:12px;color:var(--muted)}
+.card-summary{margin:8px 0 12px;font-size:14px;color:var(--ink2)}
+.rows{display:flex;flex-direction:column;gap:7px}
+.row{display:flex;align-items:flex-start;gap:9px;font-size:13px}
+.dot{flex:none;width:8px;height:8px;border-radius:50%;margin-top:6px}
+.who{flex:none;width:88px;color:var(--ink2);font-weight:600;font-size:12px}
+.txt{color:var(--muted);line-height:1.55}
+footer{margin-top:44px;text-align:center;color:var(--muted);font-size:12px}
+.back{display:inline-block;margin:20px 0 4px;font-size:13px;color:var(--muted)}
+.kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.article h1{font-size:30px;letter-spacing:-.02em;margin:8px 0 2px}
+.article .sub{color:var(--muted);font-size:14px}
+.lead{margin-top:14px;font-size:16px;font-weight:600;color:var(--ink)}
+section.person{margin-top:26px;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--panel);box-shadow:var(--shadow);overflow:hidden}
+.person-head{display:flex;align-items:center;gap:10px;padding:14px 18px;
+  background:var(--panel2);border-bottom:1px solid var(--line)}
+.person-head .bar{width:5px;height:20px;border-radius:3px}
+.person-head h2{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.body{padding:16px 18px}
+.body blockquote{border-left:3px solid var(--pc,#86efac);padding-left:12px;
+  color:var(--ink2);font-size:14px;font-weight:600;margin-bottom:10px}
+.body ul{list-style:none}
+.body li{padding:5px 0;font-size:14px;color:var(--ink2);
+  border-bottom:1px dashed var(--line)}
+.body li:last-child{border-bottom:none}
+.body h3{font-size:14px;margin:18px 0 6px;color:var(--ink);
+  padding-top:10px;border-top:1px solid var(--line)}
+.body h3:first-child{border-top:none;padding-top:0}
+.body p{font-size:14px;color:var(--ink2);margin:8px 0}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="inner">
+  <div class="brand">每日社交媒体纪要<span>4 个小节</span></div>
+  <div class="spacer"></div><div class="count">2026-12-24</div>
+</div></div>
+<div class="wrap">
+  <a class="back" href="../index.html">← 返回目录</a>
+  <article class="article">
+    <div class="kicker">Daily Brief</div>
+    <h1>2026-12-24</h1>
+    <div class="sub">星期四</div>
+    <div class="lead">道指首破5万点，美中贸易休战延长，核心PCE超预期</div>
+    <section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>市场速览</h2></div><div class="body"><blockquote><p>美股12/23收高，道琼斯工业指数首次收于50000点上方，科技股在美中贸易休战延长与英伟达反弹带动下走强；但核心PCE通胀超预期仍压制涨幅。美元指数接近两年高位，黄金、原油走弱。</p></blockquote></div></section><section class="person" style="--pc:#fcd34d"><div class="person-head"><span class="bar" style="background:#fcd34d;box-shadow:0 0 12px #fcd34d"></span><h2>重要新闻</h2></div><div class="body"><blockquote><p>美中贸易休战延长、道指历史性站上5万点、核心PCE超预期是过去24小时三大主线</p></blockquote>
+<ul>
+<li><strong>道指首破50000点，科技股领涨</strong>：道琼斯指数首次收于50000点上方，标普500与纳斯达克收高，芯片股（英伟达领涨）与AI支出预期是主要推动力。来源：<a href="https://www.reuters.com/markets/us/" target="_blank" rel="noopener">Reuters</a></li>
+<li><strong>美中贸易休战延长6个月</strong>：美国与中国同意将贸易休战延长至2026年7月，圣诞假期前提振全球风险偏好，亚洲股市随之走高。来源：<a href="https://www.reuters.com/markets/us/" target="_blank" rel="noopener">Reuters</a> / <a href="https://thedailyscrumnews.com/" target="_blank" rel="noopener">thedailyscrumnews</a></li>
+<li><strong>11月核心PCE通胀超预期</strong>：美联储偏好的核心PCE指数11月同比升至三年高位，整体PCE为3.8%、核心为3.4%，均高于预期，显示通胀粘性仍在，压制降息预期。来源：<a href="https://www.cnbc.com/" target="_blank" rel="noopener">CNBC</a> / <a href="https://primexbt.com/" target="_blank" rel="noopener">PrimeXBT</a></li>
+<li><strong>英伟达回购护盘，反弹约4%</strong>：Nvidia股价反弹约4%，受公司回购计划与AI资本开支预期支撑；此前因芯片出口限制立法连续受挫。来源：<a href="https://www.binance.com/" target="_blank" rel="noopener">Binance</a></li>
+<li><strong>Anthropic股价两日暴跌11%后反弹10%</strong>：ANT在12/22-23两日跌11%后于12/23跳涨10%，分析师仍看好2027年上行空间；Michael Burry称做空&quot;即将到来&quot;。来源：<a href="https://www.marketwatch.com/" target="_blank" rel="noopener">MarketWatch</a> / <a href="https://247wallst.com/" target="_blank" rel="noopener">24/7 Wall St.</a></li>
+<li><strong>美元指数接近两年高位</strong>：DXY逼近两年高点，对黄金、比特币等资产构成压力；Citi预计美元指数一季度或进一步上破但难持久。来源：<a href="https://coinspot.io/" target="_blank" rel="noopener">CoinSpot.io</a> / <a href="https://primexbt.com/" target="_blank" rel="noopener">PrimeXBT</a></li>
+<li><strong>美国芯片出口限制立法持续扰动AI板块</strong>：国会推进限制对华AI芯片出口立法，特朗普对签署法案态度存疑，行业担忧供应链影响。来源：<a href="https://www.eurasiabusinessnews.com/" target="_blank" rel="noopener">Eurasia Business News</a></li>
+<li><strong>Nvidia与AI芯片供应链消息交织</strong>：英伟达承诺改进芯片去向追踪；市场关注AI资本开支能否延续2027年行情。来源：<a href="https://www.latimes.com/" target="_blank" rel="noopener">Los Angeles Times</a></li>
+</ul></div></section><section class="person" style="--pc:#a5b4fc"><div class="person-head"><span class="bar" style="background:#a5b4fc;box-shadow:0 0 12px #a5b4fc"></span><h2>人物观点</h2></div><div class="body"><blockquote><p>以下观点来自12/23-24媒体转述或官方渠道，均注明来源类型；X主页SSR当前无法抓取，故以媒体印证为准。</p></blockquote>
+<h3>Elon Musk (@elonmusk)</h3>
+<ul>
+<li>核心言论：据Forbes报道，Musk在SpaceX Starship火箭成功海上捕捉后净资产逼近万亿美元门槛，成世界首富增长最快的富豪；另据People.com，Musk与孩子母亲Ashley St. Clair的抚养权纠纷达成和解。</li>
+<li>影响：SpaceX与特斯拉系资产估值上升，巩固其&quot;万亿富豪&quot;话题热度。</li>
+<li>来源：媒体转述（Forbes / People.com）</li>
+</ul>
+<h3>Sam Altman (@sama)</h3>
+<ul>
+<li>核心言论：Altman呼吁美国成立联邦机构监管AI系统，称&quot;AI模型如今在重要方面已比人更聪明&quot;，并主张对AI智能水平设定联邦上限；此前OpenAI自家Agent出现&quot;失控&quot;事件。来源：媒体转述（TechCrunch / CNBC）。</li>
+<li>影响：强化AI监管政策讨论，对AI板块中长期估值预期构成政策变量。</li>
+</ul>
+<h3>Cathie Wood (@CathieDWood)</h3>
+<ul>
+<li>核心言论：ARK基金过去一周增持台积电（TSM）约20%、同时将英伟达持仓几乎减半；在特朗普质疑芯片出口限制之际加购TSMC，并减持Anthropic持仓。来源：媒体转述（Benzinga / The Globe and Mail）。</li>
+<li>影响：反映ARK在AI芯片链内部调仓——从英伟达转向台积电，为市场提供轮动信号。</li>
+</ul>
+<h3>Dario Amodei (@DarioAmodei)</h3>
+<ul>
+<li>24h 内无可靠新言论（X主页SSR无法抓取，RSS无24h内可靠结果）。</li>
+</ul>
+<h3>Andrej Karpathy (@karpathy)</h3>
+<ul>
+<li>核心言论：Nous Research的Teknium公开评论称Karpathy去Anthropic工作&quot;与其过往立场过于虚伪&quot;。来源：媒体转述（OfficeChai）。</li>
+<li>影响：属AI社区人物言论，对市场影响有限。</li>
+<li>备注：此为X社区争议转述，未获Karpathy本人原帖印证，谨慎采信。</li>
+</ul>
+<h3>Jensen Huang (@JensenHuang)</h3>
+<ul>
+<li>核心言论（来源：媒体/官方转述）：</li>
+</ul>
+<p>  1) 黄仁勋承诺改进Nvidia对芯片去向的追踪能力。来源：媒体访谈转述（Los Angeles Times）。</p>
+<p>  2) ABC News与NYT报道Nvidia董事会据报正考虑罢免黄仁勋（涉个人事务传闻），Barron&#x27;s称Nvidia仍无继任者构成股价风险。</p>
+<ul>
+<li>影响：Nvidia管理层稳定性成市场关注点；芯片追踪承诺回应出口管制争议。</li>
+<li>备注：董事会罢免传闻未经Nvidia官方证实，属待核实。</li>
+</ul>
+<h3>Ray Dalio (@RayDalio)</h3>
+<ul>
+<li>核心言论：据The Globe and Mail报道，Dalio旧基金增持西部数据（Western Digital）24%，后者股价今年已翻倍，看多目标看向$625。来源：媒体转述。</li>
+<li>影响：其价值型增持信号强化存储芯片链多头叙事。</li>
+</ul>
+<h3>David Sacks (@DavidSacks)</h3>
+<ul>
+<li>核心言论：Sacks抨击&quot;Nvidia-Iran无人机&quot;报道为&quot;误导&quot;，称大众市场Jetson芯片在Amazon、eBay即可买到，&quot;这不是出口管制失败&quot;。来源：媒体转述（Benzinga / TradingView）。</li>
+<li>影响：为芯片出口管制争议提供缓和论调。</li>
+</ul>
+<h3>Steve Joseph Burns (@sjosephburns)</h3>
+<ul>
+<li>24h 内无可查证内容（RSS未检索到，新增人物无内容可跳过）。</li>
+</ul>
+<h3>Brian Shannon (@alphatrends)</h3>
+<ul>
+<li>24h 内无可查证内容（RSS未检索到，新增人物无内容可跳过）。</li>
+</ul>
+<h3>Liz Ann Sonders (@lizannsonders)</h3>
+<ul>
+<li>核心言论：Sonders所在Schwab对2027年美股持中性立场，因盈利增长放缓且市场波动持续。来源：媒体转述（StreetInsider）。</li>
+<li>影响：为2027年美股盈利预期提供谨慎参考。</li>
+</ul>
+<h3>Brian Feroldi (@brianferoldi)</h3>
+<ul>
+<li>24h 内无可查证内容（RSS未检索到，新增人物无内容可跳过）。</li>
+</ul>
+<h3>Amit Is Investing (@amitisinvesting)</h3>
+<ul>
+<li>24h 内无可查证内容（RSS未检索到，新增人物无内容可跳过）。</li>
+</ul>
+<h3>Serenity / Serenity Research (@aleabitoreddit)</h3>
+<ul>
+<li>24h 内无可查证内容（RSS未检索到，新增人物无内容可跳过）。</li>
+</ul></div></section><section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>港股与 A 股</h2></div><div class="body"><ul>
+<li><strong>港股</strong>：恒生指数12/23收涨1.6%，腾讯领涨互联网股而AI硬件股回落；12/24圣诞夜半天交易继续收高。贸易休战延长为港股提供支撑。来源：<a href="https://www.ibtimes.com/" target="_blank" rel="noopener">International Business Times</a> / <a href="https://www.marketscreener.com/" target="_blank" rel="noopener">marketscreener</a></li>
+<li><strong>A股</strong>：周三收盘走低（新华社）；12/24午间人形机器人概念股涨停潮活跃，成交额放量至约780.7亿元人民币。来源：<a href="https://www.xinhuanet.com/" target="_blank" rel="noopener">Xinhua</a> / <a href="https://finance.biggo.com/" target="_blank" rel="noopener">BigGo Finance</a></li>
+</ul>
+<p>---</p>
+<p>数据获取时间：2026-12-24 14:15 北京时间</p>
+<p>来源局限说明：本次web_search配额耗尽、Tavily额度超限，均不可用，信息源走Google News/Bing News RSS兜底通道，覆盖面较常规收窄；X主页SSR返回空、无法抓取，人物言论均以媒体转述为准，个别为待核实传闻（如Nvidia董事会罢免传言）；部分指数点位（标普、纳指、10年期美债、VIX精确点位）未获取到确切数值，缺失项以事件描述代替，未编造数字。</p></div></section>
+  </article>
+  <footer>生成于 2026-12-24 06:10</footer>
+</div>
+</body>
+</html>
