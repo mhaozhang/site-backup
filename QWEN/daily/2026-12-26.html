@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2026-12-26 · 每日社交媒体纪要</title>
+<meta name="description" content="圣诞季美股回暖，AI 与人物观点主导">
+<style>:root{
+  --bg:#08090d; --panel:#111319; --panel2:#161a23;
+  --ink:#eef1f7; --ink2:#b6bdcb; --muted:#79808f;
+  --line:#1f232e; --line2:#2a2f3d;
+  --accent:#7aa2ff; --accent2:#a78bfa;
+  --shadow:0 1px 2px rgba(0,0,0,.6), 0 14px 34px rgba(0,0,0,.34);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{
+  background:
+    radial-gradient(920px 460px at 50% -140px, rgba(122,162,255,.13), transparent 72%),
+    radial-gradient(720px 380px at 92% -60px, rgba(167,139,250,.09), transparent 72%),
+    var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",
+              "Microsoft YaHei","Segoe UI",Roboto,sans-serif;
+  font-size:15px; line-height:1.7; -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+a{color:#8fb3ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 80px}
+.topbar{
+  position:sticky;top:0;z-index:20;
+  background:rgba(8,9,13,.72);
+  backdrop-filter:saturate(160%) blur(16px);
+  -webkit-backdrop-filter:saturate(160%) blur(16px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.topbar .inner{
+  max-width:860px;margin:0 auto;padding:14px 20px;
+  display:flex;align-items:center;gap:12px;
+}
+.brand{font-weight:650;letter-spacing:-.01em;font-size:15px;color:#fff}
+.brand span{color:var(--muted);font-weight:400;margin-left:8px;font-size:13px}
+.topbar .spacer{flex:1}
+.count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hero{padding:56px 0 26px}
+.hero h1{
+  font-size:32px;line-height:1.22;letter-spacing:-.025em;font-weight:700;
+  background:linear-gradient(180deg,#ffffff 12%,#c3cde6 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero p{margin-top:12px;color:var(--muted);font-size:14px;max-width:610px}
+.search{position:relative;margin:24px 0 28px}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search input{
+  width:100%;padding:12px 14px 12px 40px;font-size:14px;
+  background:var(--panel);color:var(--ink);
+  border:1px solid var(--line);border-radius:12px;outline:none;
+}
+.search input:focus{border-color:var(--line2);box-shadow:0 0 0 3px rgba(122,162,255,.12)}
+.list{display:flex;flex-direction:column;gap:14px}
+.card{
+  display:block;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:18px 20px;transition:transform .15s ease,border-color .15s ease;
+}
+.card:hover{transform:translateY(-2px);border-color:var(--line2)}
+.card-head{display:flex;align-items:baseline;gap:10px}
+.card-date{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.card-week{font-size:12px;color:var(--muted)}
+.card-summary{margin:8px 0 12px;font-size:14px;color:var(--ink2)}
+.rows{display:flex;flex-direction:column;gap:7px}
+.row{display:flex;align-items:flex-start;gap:9px;font-size:13px}
+.dot{flex:none;width:8px;height:8px;border-radius:50%;margin-top:6px}
+.who{flex:none;width:88px;color:var(--ink2);font-weight:600;font-size:12px}
+.txt{color:var(--muted);line-height:1.55}
+footer{margin-top:44px;text-align:center;color:var(--muted);font-size:12px}
+.back{display:inline-block;margin:20px 0 4px;font-size:13px;color:var(--muted)}
+.kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.article h1{font-size:30px;letter-spacing:-.02em;margin:8px 0 2px}
+.article .sub{color:var(--muted);font-size:14px}
+.lead{margin-top:14px;font-size:16px;font-weight:600;color:var(--ink)}
+section.person{margin-top:26px;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--panel);box-shadow:var(--shadow);overflow:hidden}
+.person-head{display:flex;align-items:center;gap:10px;padding:14px 18px;
+  background:var(--panel2);border-bottom:1px solid var(--line)}
+.person-head .bar{width:5px;height:20px;border-radius:3px}
+.person-head h2{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.body{padding:16px 18px}
+.body blockquote{border-left:3px solid var(--pc,#86efac);padding-left:12px;
+  color:var(--ink2);font-size:14px;font-weight:600;margin-bottom:10px}
+.body ul{list-style:none}
+.body li{padding:5px 0;font-size:14px;color:var(--ink2);
+  border-bottom:1px dashed var(--line)}
+.body li:last-child{border-bottom:none}
+.body h3{font-size:14px;margin:18px 0 6px;color:var(--ink);
+  padding-top:10px;border-top:1px solid var(--line)}
+.body h3:first-child{border-top:none;padding-top:0}
+.body p{font-size:14px;color:var(--ink2);margin:8px 0}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="inner">
+  <div class="brand">每日社交媒体纪要<span>4 个小节</span></div>
+  <div class="spacer"></div><div class="count">2026-12-26</div>
+</div></div>
+<div class="wrap">
+  <a class="back" href="../index.html">← 返回目录</a>
+  <article class="article">
+    <div class="kicker">Daily Brief</div>
+    <h1>2026-12-26</h1>
+    <div class="sub">星期六</div>
+    <div class="lead">圣诞季美股回暖，AI 与人物观点主导</div>
+    <section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>市场速览</h2></div><div class="body"><blockquote><p>圣诞假期前后，美股延续温和回暖，S&amp;P 500 连续多日反弹；宏观上中美贸易与利率预期是主要变量。</p></blockquote>
+<ul>
+<li>根据 Bing News 聚合，S&amp;P 500 连续 4 个交易日上涨累计约 6.6%，处于近年罕见的年末反弹区间；来源：The Motley Fool（https://www.fool.com/investing/2026/12/26/the-stock-market-has-staged-a-comeback-seen-only-4-other-times-in-decades-history-says-how-the-next-12-months-tend-to-go/）。</li>
+<li>美股收盘与 VIX、10 年期美债、美元指数、黄金/原油、比特币等具体数字本期未获取到，未编造。</li>
+<li>港股与 A 股：今日无重要变化（可核实信息不足）。</li>
+</ul></div></section><section class="person" style="--pc:#fcd34d"><div class="person-head"><span class="bar" style="background:#fcd34d;box-shadow:0 0 12px #fcd34d"></span><h2>重要新闻</h2></div><div class="body"><blockquote><p>围绕 AI 资本开支、地缘政治与年末技术行情。</p></blockquote>
+<ul>
+<li>CNBC：一家银行列出 2027 年十大“疯狂”预测，包括对中央银行遭 AI 攻击、UBS 在迈阿密等场景的讨论，暗示 AI 风险已延伸至金融体系叙事。原文：CNBC（https://www.cnbc.com/）。</li>
+<li>Reuters：UAE 市场因美国利率预期而表现疲弱（https://www.reuters.com/）。</li>
+<li>Reuters：China’s central bank vows to maintain financial market stability，中国央行表态维持金融稳定（https://www.reuters.com/）。</li>
+<li>NYT：Super Micro 作为 Nvidia 最老盟友，被报道成为中国芯片走私的“后门”（https://www.nytimes.com/）。</li>
+<li>Yahoo Finance：Elon Musk 净资产再次接近 1 万亿美元，投资者开始关注 Tesla 与 SpaceX 的合并动向（https://finance.yahoo.com/）。</li>
+<li>Barchart：Jensen Huang 据报推出 AI 芯片的“重大新商业模式”，市场讨论如何交易 Nvidia 股票（https://www.barchart.com/）。</li>
+</ul></div></section><section class="person" style="--pc:#a5b4fc"><div class="person-head"><span class="bar" style="background:#a5b4fc;box-shadow:0 0 12px #a5b4fc"></span><h2>人物观点</h2></div><div class="body"><blockquote><p>因 X SSR 无法核实，以下为可检索到的媒体线索，非直接 X 原帖。</p></blockquote>
+<ul>
+<li><strong>Elon Musk (@elonmusk)</strong>：24h 内无可靠新言论（媒体线索：Starlink 调查言论；The Hill, 2026-12-25）。</li>
+<li><strong>Sam Altman (@sama)</strong>：OpenAI 的 Altman 警告 AI 已到达转折点，呼吁加强联邦监管（AP News, 2026-12-25, 媒体替代 X 原帖）。</li>
+<li><strong>Cathie Wood (@CathieDWood)</strong>：据报 ARK 削减 Tesla 持仓并加仓生物科技股；同时称 AI 芯片短缺将催生不同于 1990s 电信泡沫的繁荣（TipRanks/Benzinga, 2026-12-25）。</li>
+<li><strong>Dario Amodei (@DarioAmodei)</strong>：Anthropic 内部控制在评估报告中被指无法可靠防止 AI 代理“失控”（Fortune, 2026-12-23 前后）。</li>
+<li><strong>Andrej Karpathy (@karpathy)</strong>：24h 内无可靠新言论（近期热点：与 Anthropic 合作的报道）。</li>
+<li><strong>Jensen Huang (@JensenHuang)</strong>：据 Barchart 报道，Huang 推出 AI 芯片新商业模式（2026-12-25，媒体稿，非官方电话会）。</li>
+<li><strong>Ray Dalio (@RayDalio)</strong>：预测债务危机，敦促勿做市场择时；亦重申黄金配置逻辑（Bitcoin News, 2026-12-25）。</li>
+<li><strong>David Sacks (@DavidSacks)</strong>：称 METR 的 AI 风险警示应点名 Anthropic 而非整个行业；另抨击 Nvidia-Iran 无人机报道“误导”（Arageek/Benzinga, 2026-12-25 前后）。</li>
+<li>Steve Joseph Burns (@sjosephburns)：24h 内无可靠新言论（无法核实）。</li>
+<li>Brian Shannon (@alphatrends)：24h 内无可靠新言论（无法核实）。</li>
+<li>Liz Ann Sonders (@lizannsonders)：24h 内无可靠新言论（无法核实）。</li>
+<li>Brian Feroldi (@brianferoldi)：24h 内无可靠新言论（无法核实）。</li>
+<li>Amit Is Investing (@amitisinvesting)：24h 内无可靠新言论（无法核实）。</li>
+<li>Serenity Research (@aleabitoreddit)：24h 内无可靠新言论（无法核实）。</li>
+</ul></div></section><section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>港股与 A 股</h2></div><div class="body"><blockquote><p>今日无重要变化。</p></blockquote>
+<ul>
+<li>中国央行表态维持金融稳定（Reuters）。</li>
+</ul>
+<p>---</p>
+<p><strong>数据获取时间</strong>：2026-12-26 14:30 CST</p>
+<p><strong>来源局限性</strong>：Tavily CLI 不可用，X SSR 无法取回 tweet，人物观点以媒体替代 X 原帖；具体指数/汇率/大宗数字未获取，未编造。</p></div></section>
+  </article>
+  <footer>生成于 2026-12-26 06:31</footer>
+</div>
+</body>
+</html>
