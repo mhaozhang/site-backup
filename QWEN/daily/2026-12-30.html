@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2026-12-30 · 每日社交媒体纪要</title>
+<meta name="description" content="美股连跌两日，10年期美债破5%，纳斯达克失守25000点">
+<style>:root{
+  --bg:#08090d; --panel:#111319; --panel2:#161a23;
+  --ink:#eef1f7; --ink2:#b6bdcb; --muted:#79808f;
+  --line:#1f232e; --line2:#2a2f3d;
+  --accent:#7aa2ff; --accent2:#a78bfa;
+  --shadow:0 1px 2px rgba(0,0,0,.6), 0 14px 34px rgba(0,0,0,.34);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{
+  background:
+    radial-gradient(920px 460px at 50% -140px, rgba(122,162,255,.13), transparent 72%),
+    radial-gradient(720px 380px at 92% -60px, rgba(167,139,250,.09), transparent 72%),
+    var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",
+              "Microsoft YaHei","Segoe UI",Roboto,sans-serif;
+  font-size:15px; line-height:1.7; -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+a{color:#8fb3ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 80px}
+.topbar{
+  position:sticky;top:0;z-index:20;
+  background:rgba(8,9,13,.72);
+  backdrop-filter:saturate(160%) blur(16px);
+  -webkit-backdrop-filter:saturate(160%) blur(16px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.topbar .inner{
+  max-width:860px;margin:0 auto;padding:14px 20px;
+  display:flex;align-items:center;gap:12px;
+}
+.brand{font-weight:650;letter-spacing:-.01em;font-size:15px;color:#fff}
+.brand span{color:var(--muted);font-weight:400;margin-left:8px;font-size:13px}
+.topbar .spacer{flex:1}
+.count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hero{padding:56px 0 26px}
+.hero h1{
+  font-size:32px;line-height:1.22;letter-spacing:-.025em;font-weight:700;
+  background:linear-gradient(180deg,#ffffff 12%,#c3cde6 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero p{margin-top:12px;color:var(--muted);font-size:14px;max-width:610px}
+.search{position:relative;margin:24px 0 28px}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search input{
+  width:100%;padding:12px 14px 12px 40px;font-size:14px;
+  background:var(--panel);color:var(--ink);
+  border:1px solid var(--line);border-radius:12px;outline:none;
+}
+.search input:focus{border-color:var(--line2);box-shadow:0 0 0 3px rgba(122,162,255,.12)}
+.list{display:flex;flex-direction:column;gap:14px}
+.card{
+  display:block;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:18px 20px;transition:transform .15s ease,border-color .15s ease;
+}
+.card:hover{transform:translateY(-2px);border-color:var(--line2)}
+.card-head{display:flex;align-items:baseline;gap:10px}
+.card-date{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.card-week{font-size:12px;color:var(--muted)}
+.card-summary{margin:8px 0 12px;font-size:14px;color:var(--ink2)}
+.rows{display:flex;flex-direction:column;gap:7px}
+.row{display:flex;align-items:flex-start;gap:9px;font-size:13px}
+.dot{flex:none;width:8px;height:8px;border-radius:50%;margin-top:6px}
+.who{flex:none;width:88px;color:var(--ink2);font-weight:600;font-size:12px}
+.txt{color:var(--muted);line-height:1.55}
+footer{margin-top:44px;text-align:center;color:var(--muted);font-size:12px}
+.back{display:inline-block;margin:20px 0 4px;font-size:13px;color:var(--muted)}
+.kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.article h1{font-size:30px;letter-spacing:-.02em;margin:8px 0 2px}
+.article .sub{color:var(--muted);font-size:14px}
+.lead{margin-top:14px;font-size:16px;font-weight:600;color:var(--ink)}
+section.person{margin-top:26px;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--panel);box-shadow:var(--shadow);overflow:hidden}
+.person-head{display:flex;align-items:center;gap:10px;padding:14px 18px;
+  background:var(--panel2);border-bottom:1px solid var(--line)}
+.person-head .bar{width:5px;height:20px;border-radius:3px}
+.person-head h2{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.body{padding:16px 18px}
+.body blockquote{border-left:3px solid var(--pc,#86efac);padding-left:12px;
+  color:var(--ink2);font-size:14px;font-weight:600;margin-bottom:10px}
+.body ul{list-style:none}
+.body li{padding:5px 0;font-size:14px;color:var(--ink2);
+  border-bottom:1px dashed var(--line)}
+.body li:last-child{border-bottom:none}
+.body h3{font-size:14px;margin:18px 0 6px;color:var(--ink);
+  padding-top:10px;border-top:1px solid var(--line)}
+.body h3:first-child{border-top:none;padding-top:0}
+.body p{font-size:14px;color:var(--ink2);margin:8px 0}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="inner">
+  <div class="brand">每日社交媒体纪要<span>4 个小节</span></div>
+  <div class="spacer"></div><div class="count">2026-12-30</div>
+</div></div>
+<div class="wrap">
+  <a class="back" href="../index.html">← 返回目录</a>
+  <article class="article">
+    <div class="kicker">Daily Brief</div>
+    <h1>2026-12-30</h1>
+    <div class="sub">星期三</div>
+    <div class="lead">美股连跌两日，10年期美债破5%，纳斯达克失守25000点</div>
+    <section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>市场速览</h2></div><div class="body"><blockquote><p>周二（12/29）美股三大指数连续第二个交易日收跌，科技股与纳斯达克领跌，因 AI 担忧与美债收益率上行（10年期突破 5.06%）压制估值；&quot;圣诞老人行情&quot;落空。纳指已回吐自上周三以来的全部涨幅，并跌破 25000 点整数关口；标普500 与道指形成&quot;死叉&quot;。</p></blockquote>
+<ul>
+<li>三大指数收跌：标普500 约 -0.1%、道指约 -0.05%、纳斯达克约 -0.4%（待核实精确点位），纳斯达克失守 25,000</li>
+<li>10年期美债收益率突破 5%，一度触及 5.06%+；2年期约 4.86%；美元指数接近 22 个月高位</li>
+<li>VIX 升至约 15.9；黄金跌至近一个月低点，比特币回落（约 $48,311），能源为唯一收涨板块</li>
+<li>周三（12/30）亚盘：恒指 +1.24%（收 22,496）、沪深300 +0.45%、日经 +0.42%、韩国 KOSPI -1.21%</li>
+<li>市场等待周三 2:00 pm ET 公布的美联储 12 月会议纪要</li>
+</ul></div></section><section class="person" style="--pc:#fcd34d"><div class="person-head"><span class="bar" style="background:#fcd34d;box-shadow:0 0 12px #fcd34d"></span><h2>重要新闻</h2></div><div class="body"><blockquote><p><strong>美联储 12 月纪要周三公布，市场关注明年加息路径。</strong> 12 月美联储已加息 25bp，联邦基金目标区间升至 4%-4.25%；点阵图预测 2027 年再加息两次，但 19 名官员中有 8 人预计三次。NewEdge Wealth 首席投资官 Cameron Dawson 警告，若 2 年期收益率创新高，意味美联储明年加息不止两次，将对权益估值构成压力。</p></blockquote>
+<ul>
+<li>事实：12 月纪要将揭示官员对 2027 年加息路径的分歧；8/19 官员预计明年三次加息。影响：债市收益率上行是当前压制美股估值的主线。</li>
+<li>原文：https://www.cnbc.com/stock-market-daily-recap/</li>
+</ul>
+<blockquote><p><strong>美国空袭古巴，全球谴责。</strong> 联合国会议上多国围绕美国对哈瓦那袭击交锋，超 100 名美国国际法专家指袭击明显违法。市场关注地缘升级对油价与避险资产的影响。</p></blockquote>
+<ul>
+<li>事实：美国对古巴发动空袭，特朗普称&quot;极好&quot;会谈，国际社会警告勿进一步打击。影响：原油上行、金价/美元避险属性凸显，风险情绪承压。</li>
+<li>原文：https://www.reuters.com/ ；https://www.nytimes.com/</li>
+</ul>
+<blockquote><p><strong>NVIDIA 对华芯片出口限制将于 1 月 1 日成为法律。</strong> 特朗普不签署也不否决新芯片出口法案，令其自动生效（Blackwell 对华禁售）；云服务与追踪规则暂缓。这对英伟达中国业务构成直接冲击。</p></blockquote>
+<ul>
+<li>事实：法案生效后英伟达对华销售进一步收紧，此前英伟达已因中国限制承担约 45 亿美元损失。影响：芯片股承压，NVDA 周二跌约 1.2%。</li>
+<li>原文：https://www.techtimes.com/ ；https://www.yahoo.com/finance/</li>
+</ul>
+<blockquote><p><strong>谷歌确认黑客窃取 Gemini 两款 AI 模型代码。</strong> Alphabet 证实黑客盗取两代 Gemini 模型源码，拖累科技与 AI 股情绪。Alphabet、英伟达、美光等周二集体走低。</p></blockquote>
+<ul>
+<li>事实：Alphabet 确认安全事件，情绪面压制 AI 板块。影响：科技股连续两日领跌，纳指破位。</li>
+<li>原文：https://www.ibtimes.co.uk/ ；https://stocktitan.net/</li>
+</ul>
+<blockquote><p><strong>韩国反垄断机构否决 Naver 以 110 亿美元收购 Dunamu。</strong> 韩国公平交易委员会称合并将显著限制多个市场竞争（在线支付与数字资产交易市场），Naver 周三跌约 1.4%。</p></blockquote>
+<ul>
+<li>事实：110 亿美元并购被否，Dunamu 为加密交易平台运营商。影响：韩国数字资产与互联网板块承压。</li>
+<li>原文：https://www.cnbc.com/</li>
+</ul>
+<blockquote><p><strong>人民币兑美元中间价四年来首次跌破 6.7。</strong> CFETS 将人民币中间价设定在 6.6998，为 2022 年以来首次低于 6.7；在岸与离岸人民币在 6.664 附近交易，较年初高于 7 明显走强。</p></blockquote>
+<ul>
+<li>事实：中间价 6.6998，人民币走强。影响：美元强势中人民币相对坚挺，利好外资流入。</li>
+<li>原文：https://www.cnbc.com/</li>
+</ul>
+<blockquote><p><strong>马斯克、奥特曼、阿莫迪、扎克伯格将于明年 2 月 9 日赴国会作证。</strong> 民主党推动的新一届国会首次重大 AI 听证会，聚焦 AI 监管；Axios/Reuters 均已报道。</p></blockquote>
+<ul>
+<li>事实：四位 AI 巨头 CEO 将出席 2 月 9 日听证。影响：AI 监管预期升温，或影响板块估值。</li>
+<li>原文：https://www.axios.com/ ；https://www.reuters.com/</li>
+</ul>
+<blockquote><p><strong>中国股市将创 2022 年以来最差年度表现。</strong> 阿里巴巴、腾讯年内跌幅超 40%；CNBC 分析 2027 年展望。市场关注政策与科技监管走向。</p></blockquote>
+<ul>
+<li>事实：A 股/港股 2026 年整体承压，龙头科技股大幅回撤。影响：恒指、沪深 300 年末情绪偏弱，但周三亚盘小幅反弹。</li>
+<li>原文：https://www.cnbc.com/</li>
+</ul></div></section><section class="person" style="--pc:#a5b4fc"><div class="person-head"><span class="bar" style="background:#a5b4fc;box-shadow:0 0 12px #a5b4fc"></span><h2>人物观点</h2></div><div class="body"><h3>Elon Musk (@elonmusk)</h3>
+<ul>
+<li>核心言论：以 2026 年 SpaceX 股份赠予儿童（含特朗普账户）收官；并确认将出席明年 2 月 9 日国会 AI 听证会（与 Altman、Amodei、Zuckerberg 同场）。</li>
+<li>影响：SpaceX 估值与私人股权热度延续；AI 监管听证或波及特斯拉与 AI 板块。</li>
+<li>来源：Business Insider（SpaceX 股权赠予）；Reuters（国会听证）。来源类型：媒体报道。</li>
+</ul>
+<h3>Sam Altman (@sama)</h3>
+<ul>
+<li>核心言论：确认将出席 2 月 9 日国会 AI 听证会；另被报道为应对地缘不确定性添置&quot;末日地堡&quot;式设施（个人层面）。</li>
+<li>影响：OpenAI 作为 AI 监管焦点，国会听证或影响 AI 政策预期。</li>
+<li>来源：Reuters / Axios（听证会）；NewsNation（地堡）。来源类型：媒体报道。</li>
+</ul>
+<h3>Cathie Wood (@CathieDWood)</h3>
+<ul>
+<li>核心言论：其 ARK Invest 卖出特斯拉（TSLA）股份，时值特斯拉 Cybercab 交付、MKBHD 剃头赌约到期前后。</li>
+<li>影响：ARK 调仓信号被市场解读，关注其 AI/电动车持仓动向。</li>
+<li>来源：TradingView / Benzinga（ARK 卖特斯拉）。来源类型：媒体报道（原帖时间待核实）。</li>
+</ul>
+<h3>Dario Amodei (@DarioAmodei)</h3>
+<ul>
+<li>核心言论：确认将出席 2 月 9 日国会 AI 听证会，与马斯克、奥特曼、扎克伯格共同作证。</li>
+<li>影响：Anthropic 岁末处于 PR 舆论漩涡，监管听证或放大 AI 安全讨论。</li>
+<li>来源：Axios / Reuters（听证会）。来源类型：媒体报道。</li>
+</ul>
+<h3>Andrej Karpathy (@karpathy)</h3>
+<ul>
+<li>24h 内无可靠新言论。公开渠道未能确认其过去 24 小时内有具时效性的言论。</li>
+</ul>
+<h3>Jensen Huang (@JensenHuang)</h3>
+<ul>
+<li>核心言论（无 X 言论，改用 NVIDIA 官方/媒体替代）：① 美国对华芯片出口限制法案将于 1 月 1 日自动生效，英伟达 Blackwell 对华禁售；② 新加坡对 Huang 前合伙人曾经营的芯片出口公司提起指控，涉及英伟达服务器流向中国。</li>
+<li>影响：对华业务与合规风险是英伟达当前最大不确定性。</li>
+<li>来源：Tech Times（法案生效，官方稿/媒体）；The South Shore Press / The Verge（新加坡指控，官方稿/媒体报道）。来源类型：官方稿/媒体替代（非 X）。</li>
+</ul>
+<h3>Ray Dalio (@RayDalio)</h3>
+<ul>
+<li>核心言论：警告人类&quot;发明了一种可能凌驾其上的新物种&quot;，随 AI 进步，AI 或比人类更聪明、更强大。</li>
+<li>影响：长期宏观视角重申 AI 的结构性影响，呼应其避险与资产配置观点。</li>
+<li>来源：Fortune（转述）。来源类型：媒体报道（非直接 X）。</li>
+</ul>
+<h3>David Sacks (@DavidSacks)</h3>
+<ul>
+<li>24h 内无可靠新言论。其受关注言论与&quot;特朗普空袭古巴、台海表态&quot;等政策动态相关，但未能确认其本人过去 24 小时有独立新帖。</li>
+</ul>
+<h3>Steve Joseph Burns (@sjosephburns)</h3>
+<ul>
+<li>核心言论：&quot;你管理风险；市场决定你是否获得回报。&quot;</li>
+<li>影响：重申风险优先于回报的交易纪律。</li>
+<li>来源：Traders Union（转述）。来源类型：媒体报道。</li>
+</ul>
+<h3>Brian Shannon (@alphatrends)</h3>
+<ul>
+<li>24h 内无可核实的新言论。</li>
+</ul>
+<h3>Liz Ann Sonders (@lizannsonders)</h3>
+<ul>
+<li>核心言论：建议投资者分散化投资组合。</li>
+<li>影响：年末资产配置提示，契合高收益率、高波动环境。</li>
+<li>来源：Barron&#x27;s（报道）。来源类型：媒体报道。</li>
+</ul>
+<h3>Brian Feroldi (@brianferoldi)</h3>
+<ul>
+<li>24h 内无可核实的新言论。</li>
+</ul>
+<h3>Amit Is Investing (@amitisinvesting)</h3>
+<ul>
+<li>24h 内无可核实的新言论。</li>
+</ul>
+<h3>Serenity / Serenity Research (@aleabitoreddit)</h3>
+<ul>
+<li>24h 内无可核实的新言论（同名账号为他人，未采用）。</li>
+</ul></div></section><section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>港股与 A 股</h2></div><div class="body"><blockquote><p>周三（12/30）港股与 A 股小幅反弹。恒指收涨约 1.24% 至 22,496，联想领涨、科技股分化；沪深300 涨约 0.45%，网络安全板块走强，上海加强 AI 安全治理。但全年维度中国股市为 2022 年以来最差年份，阿里、腾讯年内跌逾 40%。人民币中间价 6.6998 四年来首破 6.7，属积极信号。</p></blockquote>
+<p>---</p>
+<p>数据获取时间：2026-12-30 北京时间 14:15（美股数据为周二 12/29 收盘，亚股数据为周三 12/30 盘中/收盘）。</p>
+<p>来源局限性：Tavily 免费额度用尽（返回 429/计划上限），全部信息经由 Google News RSS 与 CNBC 官网抓取获得；无法直接抓取 X 主页 SSR，人物观点多为媒体转述，原始发帖时间未能逐一核实（尤其 Cathie Wood ARK 卖特斯拉一条）。部分精确点位（标普/道指/纳指具体收盘点位、比特币精确价）为媒体引用，标注「待核实」。禁止将任何未核实数字当作定论。</p></div></section>
+  </article>
+  <footer>生成于 2026-12-30 06:11</footer>
+</div>
+</body>
+</html>
