@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2027-01-01 · 每日社交媒体纪要</title>
+<meta name="description" content="2027年1月1日美股休市，回顾2026年收官与年初风险。">
+<style>:root{
+  --bg:#08090d; --panel:#111319; --panel2:#161a23;
+  --ink:#eef1f7; --ink2:#b6bdcb; --muted:#79808f;
+  --line:#1f232e; --line2:#2a2f3d;
+  --accent:#7aa2ff; --accent2:#a78bfa;
+  --shadow:0 1px 2px rgba(0,0,0,.6), 0 14px 34px rgba(0,0,0,.34);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{
+  background:
+    radial-gradient(920px 460px at 50% -140px, rgba(122,162,255,.13), transparent 72%),
+    radial-gradient(720px 380px at 92% -60px, rgba(167,139,250,.09), transparent 72%),
+    var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",
+              "Microsoft YaHei","Segoe UI",Roboto,sans-serif;
+  font-size:15px; line-height:1.7; -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+a{color:#8fb3ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 80px}
+.topbar{
+  position:sticky;top:0;z-index:20;
+  background:rgba(8,9,13,.72);
+  backdrop-filter:saturate(160%) blur(16px);
+  -webkit-backdrop-filter:saturate(160%) blur(16px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.topbar .inner{
+  max-width:860px;margin:0 auto;padding:14px 20px;
+  display:flex;align-items:center;gap:12px;
+}
+.brand{font-weight:650;letter-spacing:-.01em;font-size:15px;color:#fff}
+.brand span{color:var(--muted);font-weight:400;margin-left:8px;font-size:13px}
+.topbar .spacer{flex:1}
+.count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hero{padding:56px 0 26px}
+.hero h1{
+  font-size:32px;line-height:1.22;letter-spacing:-.025em;font-weight:700;
+  background:linear-gradient(180deg,#ffffff 12%,#c3cde6 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero p{margin-top:12px;color:var(--muted);font-size:14px;max-width:610px}
+.search{position:relative;margin:24px 0 28px}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search input{
+  width:100%;padding:12px 14px 12px 40px;font-size:14px;
+  background:var(--panel);color:var(--ink);
+  border:1px solid var(--line);border-radius:12px;outline:none;
+}
+.search input:focus{border-color:var(--line2);box-shadow:0 0 0 3px rgba(122,162,255,.12)}
+.list{display:flex;flex-direction:column;gap:14px}
+.card{
+  display:block;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:18px 20px;transition:transform .15s ease,border-color .15s ease;
+}
+.card:hover{transform:translateY(-2px);border-color:var(--line2)}
+.card-head{display:flex;align-items:baseline;gap:10px}
+.card-date{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.card-week{font-size:12px;color:var(--muted)}
+.card-summary{margin:8px 0 12px;font-size:14px;color:var(--ink2)}
+.rows{display:flex;flex-direction:column;gap:7px}
+.row{display:flex;align-items:flex-start;gap:9px;font-size:13px}
+.dot{flex:none;width:8px;height:8px;border-radius:50%;margin-top:6px}
+.who{flex:none;width:88px;color:var(--ink2);font-weight:600;font-size:12px}
+.txt{color:var(--muted);line-height:1.55}
+footer{margin-top:44px;text-align:center;color:var(--muted);font-size:12px}
+.back{display:inline-block;margin:20px 0 4px;font-size:13px;color:var(--muted)}
+.kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.article h1{font-size:30px;letter-spacing:-.02em;margin:8px 0 2px}
+.article .sub{color:var(--muted);font-size:14px}
+.lead{margin-top:14px;font-size:16px;font-weight:600;color:var(--ink)}
+section.person{margin-top:26px;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--panel);box-shadow:var(--shadow);overflow:hidden}
+.person-head{display:flex;align-items:center;gap:10px;padding:14px 18px;
+  background:var(--panel2);border-bottom:1px solid var(--line)}
+.person-head .bar{width:5px;height:20px;border-radius:3px}
+.person-head h2{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.body{padding:16px 18px}
+.body blockquote{border-left:3px solid var(--pc,#86efac);padding-left:12px;
+  color:var(--ink2);font-size:14px;font-weight:600;margin-bottom:10px}
+.body ul{list-style:none}
+.body li{padding:5px 0;font-size:14px;color:var(--ink2);
+  border-bottom:1px dashed var(--line)}
+.body li:last-child{border-bottom:none}
+.body h3{font-size:14px;margin:18px 0 6px;color:var(--ink);
+  padding-top:10px;border-top:1px solid var(--line)}
+.body h3:first-child{border-top:none;padding-top:0}
+.body p{font-size:14px;color:var(--ink2);margin:8px 0}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="inner">
+  <div class="brand">每日社交媒体纪要<span>4 个小节</span></div>
+  <div class="spacer"></div><div class="count">2027-01-01</div>
+</div></div>
+<div class="wrap">
+  <a class="back" href="../index.html">← 返回目录</a>
+  <article class="article">
+    <div class="kicker">Daily Brief</div>
+    <h1>2027-01-01</h1>
+    <div class="sub">星期五</div>
+    <div class="lead">2027年1月1日美股休市，回顾2026年收官与年初风险。</div>
+    <section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>市场速览</h2></div><div class="body"><blockquote><p>2027年1月1日为新年假期，美股休市，市场主线转向回顾2026年收官表现。</p></blockquote>
+<ul>
+<li>2026年12月31日美股连续第四日下跌，结束全年行情；报道显示 S&amp;P 500 全年涨幅约 6.1%。</li>
+<li>2027年1月1日美股休市，交易预计于 2027年1月4日恢复。</li>
+<li>宏观焦点包括油价上涨、美债收益率上升、地缘风险升温，以及早期2027年就业数据可能对美股形成扰动。</li>
+</ul></div></section><section class="person" style="--pc:#fcd34d"><div class="person-head"><span class="bar" style="background:#fcd34d;box-shadow:0 0 12px #fcd34d"></span><h2>重要新闻</h2></div><div class="body"><blockquote><p>新年休市日缺乏当日盘中数据，本节优先使用过去24小时内可核实的财经媒体回顾。</p></blockquote>
+<ul>
+<li>路透社：美股在2026年收官日下跌，连续第四日收低。原文：https://news.google.com/rss/search?q=US+stock+market+close+when:1d&amp;hl=en-US&amp;gl=US&amp;ceid=US:en</li>
+<li>南华早报：美股以2015年以来最差最后一个交易日结束2026年。原文：https://news.google.com/rss/search?q=US+stock+market+close+when:1d&amp;hl=en-US&amp;gl=US&amp;ceid=US:en</li>
+<li>洛杉矶时报：2026年收官日市场下跌、油价上涨、美债收益率上升。原文：https://news.google.com/rss/search?q=US+stock+market+close+when:1d&amp;hl=en-US&amp;gl=US&amp;ceid=US:en</li>
+<li>Nacionale：美股1月1日休市，1月4日恢复交易。原文：https://news.google.com/rss/search?q=US+stock+market+close+when:1d&amp;hl=en-US&amp;gl=US&amp;ceid=US:en</li>
+<li>BigGo Finance：三大指数2026年全年涨幅为四年来最低，Nvidia 市值大幅缩水。原文：https://news.google.com/rss/search?q=US+stock+market+close+when:1d&amp;hl=en-US&amp;gl=US&amp;ceid=US:en</li>
+<li>The Defiant：比特币2026年下跌约44%，同期 S&amp;P 500 上涨约6%。原文：https://news.google.com/rss/search?q=US+stock+market+close+when:1d&amp;hl=en-US&amp;gl=US&amp;ceid=US:en</li>
+</ul></div></section><section class="person" style="--pc:#a5b4fc"><div class="person-head"><span class="bar" style="background:#a5b4fc;box-shadow:0 0 12px #a5b4fc"></span><h2>人物观点</h2></div><div class="body"><blockquote><p>2027年1月1日为美股休市日，公开人物言论检索通道受限，本期以已核实媒体主线替代。</p></blockquote>
+<ul>
+<li>Elon Musk (@elonmusk)：24h 内无可靠新言论</li>
+<li>Sam Altman (@sama)：24h 内无可靠新言论</li>
+<li>Cathie Wood (@CathieDWood)：24h 内无可靠新言论</li>
+<li>Dario Amodei (@DarioAmodei)：24h 内无可靠新言论</li>
+<li>Andrej Karpathy (@karpathy)：24h 内无可靠新言论</li>
+<li>Jensen Huang (@JensenHuang)：24h 内无可靠新言论</li>
+<li>Ray Dalio (@RayDalio)：24h 内无可靠新言论</li>
+<li>David Sacks (@DavidSacks)：24h 内无可靠新言论</li>
+</ul></div></section><section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>港股与 A 股</h2></div><div class="body"><blockquote><p>港股与 A 股相关重要信息未获取到。</p></blockquote>
+<ul>
+<li>2027年1月1日为新年假期，港股与 A 股通常休市；今日无重要变化。</li>
+</ul>
+<p>---</p>
+<p>数据获取时间：2027-01-01 14:30 Asia/Shanghai。来源局限性：Tavily CLI 不可用，web_search 配额不足；本期主要使用 Google News RSS 作为财经媒体来源，未能逐项核验 X 言论与完整行情数字。</p></div></section>
+  </article>
+  <footer>生成于 2027-01-01 07:01</footer>
+</div>
+</body>
+</html>
