@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2027-01-02 · 每日社交媒体纪要</title>
+<meta name="description" content="美联储鹰派纪要推高加息预期，油金齐涨，比特币跌破5万">
+<style>:root{
+  --bg:#08090d; --panel:#111319; --panel2:#161a23;
+  --ink:#eef1f7; --ink2:#b6bdcb; --muted:#79808f;
+  --line:#1f232e; --line2:#2a2f3d;
+  --accent:#7aa2ff; --accent2:#a78bfa;
+  --shadow:0 1px 2px rgba(0,0,0,.6), 0 14px 34px rgba(0,0,0,.34);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{
+  background:
+    radial-gradient(920px 460px at 50% -140px, rgba(122,162,255,.13), transparent 72%),
+    radial-gradient(720px 380px at 92% -60px, rgba(167,139,250,.09), transparent 72%),
+    var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",
+              "Microsoft YaHei","Segoe UI",Roboto,sans-serif;
+  font-size:15px; line-height:1.7; -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+a{color:#8fb3ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 80px}
+.topbar{
+  position:sticky;top:0;z-index:20;
+  background:rgba(8,9,13,.72);
+  backdrop-filter:saturate(160%) blur(16px);
+  -webkit-backdrop-filter:saturate(160%) blur(16px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.topbar .inner{
+  max-width:860px;margin:0 auto;padding:14px 20px;
+  display:flex;align-items:center;gap:12px;
+}
+.brand{font-weight:650;letter-spacing:-.01em;font-size:15px;color:#fff}
+.brand span{color:var(--muted);font-weight:400;margin-left:8px;font-size:13px}
+.topbar .spacer{flex:1}
+.count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hero{padding:56px 0 26px}
+.hero h1{
+  font-size:32px;line-height:1.22;letter-spacing:-.025em;font-weight:700;
+  background:linear-gradient(180deg,#ffffff 12%,#c3cde6 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero p{margin-top:12px;color:var(--muted);font-size:14px;max-width:610px}
+.search{position:relative;margin:24px 0 28px}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search input{
+  width:100%;padding:12px 14px 12px 40px;font-size:14px;
+  background:var(--panel);color:var(--ink);
+  border:1px solid var(--line);border-radius:12px;outline:none;
+}
+.search input:focus{border-color:var(--line2);box-shadow:0 0 0 3px rgba(122,162,255,.12)}
+.list{display:flex;flex-direction:column;gap:14px}
+.card{
+  display:block;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:18px 20px;transition:transform .15s ease,border-color .15s ease;
+}
+.card:hover{transform:translateY(-2px);border-color:var(--line2)}
+.card-head{display:flex;align-items:baseline;gap:10px}
+.card-date{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.card-week{font-size:12px;color:var(--muted)}
+.card-summary{margin:8px 0 12px;font-size:14px;color:var(--ink2)}
+.rows{display:flex;flex-direction:column;gap:7px}
+.row{display:flex;align-items:flex-start;gap:9px;font-size:13px}
+.dot{flex:none;width:8px;height:8px;border-radius:50%;margin-top:6px}
+.who{flex:none;width:88px;color:var(--ink2);font-weight:600;font-size:12px}
+.txt{color:var(--muted);line-height:1.55}
+footer{margin-top:44px;text-align:center;color:var(--muted);font-size:12px}
+.back{display:inline-block;margin:20px 0 4px;font-size:13px;color:var(--muted)}
+.kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.article h1{font-size:30px;letter-spacing:-.02em;margin:8px 0 2px}
+.article .sub{color:var(--muted);font-size:14px}
+.lead{margin-top:14px;font-size:16px;font-weight:600;color:var(--ink)}
+section.person{margin-top:26px;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--panel);box-shadow:var(--shadow);overflow:hidden}
+.person-head{display:flex;align-items:center;gap:10px;padding:14px 18px;
+  background:var(--panel2);border-bottom:1px solid var(--line)}
+.person-head .bar{width:5px;height:20px;border-radius:3px}
+.person-head h2{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.body{padding:16px 18px}
+.body blockquote{border-left:3px solid var(--pc,#86efac);padding-left:12px;
+  color:var(--ink2);font-size:14px;font-weight:600;margin-bottom:10px}
+.body ul{list-style:none}
+.body li{padding:5px 0;font-size:14px;color:var(--ink2);
+  border-bottom:1px dashed var(--line)}
+.body li:last-child{border-bottom:none}
+.body h3{font-size:14px;margin:18px 0 6px;color:var(--ink);
+  padding-top:10px;border-top:1px solid var(--line)}
+.body h3:first-child{border-top:none;padding-top:0}
+.body p{font-size:14px;color:var(--ink2);margin:8px 0}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="inner">
+  <div class="brand">每日社交媒体纪要<span>4 个小节</span></div>
+  <div class="spacer"></div><div class="count">2027-01-02</div>
+</div></div>
+<div class="wrap">
+  <a class="back" href="../index.html">← 返回目录</a>
+  <article class="article">
+    <div class="kicker">Daily Brief</div>
+    <h1>2027-01-02</h1>
+    <div class="sub">星期六</div>
+    <div class="lead">美联储鹰派纪要推高加息预期，油金齐涨，比特币跌破5万</div>
+    <section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>市场速览</h2></div><div class="body"><blockquote><p>新年假期市场休市（美股1月1日休市，1月4日恢复），主线聚焦美联储12月鹰派纪要推高1月加息押注、地缘推升油价、避险推升金价，以及比特币跌破5万美元。</p></blockquote>
+<ul>
+<li>2026年12月31日收盘：标普500跌0.90%至7265.61，纳指跌0.96%至24493.17，道指跌0.88%至49520.78，三大指数连续第四日收跌。</li>
+<li>10年期美债收益率升至5.21%，美元指数约107.44；VIX收于17.69（单日+5.17%）。</li>
+<li>特朗普考虑对伊朗军事打击，布油单日涨约5.7%逼近89美元；黄金收创2013年来最差年度表现，比特币周五跌破5万美元。</li>
+<li>港股恒指23,964.42（-0.03%）、上证3,842.19（+0.31%）。</li>
+</ul></div></section><section class="person" style="--pc:#fcd34d"><div class="person-head"><span class="bar" style="background:#fcd34d;box-shadow:0 0 12px #fcd34d"></span><h2>重要新闻</h2></div><div class="body"><ul>
+<li>美联储12月FOMC纪要（12月30日发布）呈现鹰派转向：一致加息25bp至4.00%-4.25%，几乎全体官员预期2027年进一步加息。影响：市场对1月27日加息押注升至85%上下。原文：https://x.com/marketsday/status/2138457726036656413</li>
+<li>特朗普考虑再度大规模打击伊朗，国际油价单日大涨约5.7%（布油逼近89美元），地缘风险推动美债收益率上行。影响：能源股与通胀预期受扰，避险资产受益。原文：https://qz.com/brent-crude-rises-near-89-trump-weighs-iran-strikes-123126</li>
+<li>美国2026年12月非农就业报告定于1月8日20:30北京时间发布，是美联储1月27日议息前最关键数据。影响：就业强弱将决定美元与利率走向。原文：https://learn2.trade/week-ahead-jobs-report-fed-hike-bets-2027</li>
+<li>美国政府需再融资约9万亿美元到期债务，与大型科技公司AI基建融资竞争资金，债券市场承压。原文：https://suaragarut.id/en/dalio-us-debt-rollover-bond-pressure</li>
+<li>2026年12月31日美股收官：连续第四日收跌，但全年仍收涨；比特币2026年累跌约44%，标普500全年涨约6%。原文：https://portfolio-terminal.com/markets/stock-market-close/december-31-2026</li>
+</ul></div></section><section class="person" style="--pc:#a5b4fc"><div class="person-head"><span class="bar" style="background:#a5b4fc;box-shadow:0 0 12px #a5b4fc"></span><h2>人物观点</h2></div><div class="body"><ul>
+<li>Elon Musk (@elonmusk)：24h 内无可靠新言论（检索到旧帖时间均在24h窗口外，无法确认今日发言）。</li>
+<li>Sam Altman (@sama)：在新年展望中称AI进步&quot;令人惊叹&quot;，预期2027年AI加速，帮助人类创造&quot;惊人&quot;成果、带动&quot;新文艺复兴&quot;，OpenAI下一代模型将是最聪明的已知模型。影响：提振AI板块叙事。来源：媒体转述，https://www.ndtv.com/world-news/in-2027-ai-will-help-people-create-astonishing-things-sam-altman-12404429</li>
+<li>Cathie Wood (@CathieDWood)：在市场急跌、比特币跌破5万美元时，ARK继续买入加密股票与比特币ETF，称此轮量子恐慌为&quot;宣泄且重要&quot;的时刻；并预期Bitcoin Core可能在1月底前提出抗量子签名提案。影响：强化其逢跌买入、长期看多的立场。来源：媒体/交易记录，https://pro.edgex.exchange/en-US/news/article/ark-invest-buys-36-8m-crypto-stocks-quantum-fears</li>
+<li>Dario Amodei (@DarioAmodei)：宣布将Anthropic下一代前沿模型预训练推迟至少六周至2027年1月，以强化AI安全与对齐，并呼吁设立法律上限。影响：AI安全议题升温，但发布时间仍在评估。来源：个人essay/媒体，https://custommapposter.com/article/anthropic-delays-next-ai-model-training-dario-amodei-sam-altman-push-ai-guardrails/17947</li>
+<li>Andrej Karpathy (@karpathy)：在2027年AI时间表讨论中表示&quot;业界存在一些过度预测&quot;，强调对AGI时间表应保持审慎。影响：为过热AI叙事降温。来源：访谈/播客，https://futuresearch.ai/ai-2027-6-months-later</li>
+<li>Jensen Huang (@JensenHuang)：将出席1月5日在拉斯维加斯举行的CES 2027，主持媒体与分析师活动并发表主题演讲，聚焦NVIDIA开源AI模型与物理AI技术。影响：CES成为观察英伟达AI战略的窗口。来源：官方稿/媒体报道，https://www.yahoo.com/news/politics/articles/jensen-huang-attend-ces-2027-182834132.html</li>
+<li>Ray Dalio (@RayDalio)：1月1日警告美国约9万亿美元到期债务再融资将面临压力，与大型科技公司AI融资争夺资本，或对债市形成扰动。影响：关注长端利率与信用溢价。来源：个人警告/媒体，https://bsinews.id/en/dalio-us-debt-refinancing-pressure</li>
+<li>David Sacks (@DavidSacks)：表示参议院将于1月启动《数字资产市场清晰度法案》（CLARITY Act）立法审查，界定加密资产属证券还是大宗商品。影响：美国加密监管框架取得进展。来源：个人表态/媒体，https://cointelegraph.com.br/news/white-house-david-sacks-crypto-clarity-act-senate-january</li>
+</ul>
+<ul>
+<li>Steve Joseph Burns (@sjosephburns)：24h 内未获取到可靠新内容，本期跳过。</li>
+<li>Brian Shannon (@alphatrends)：24h 内未获取到可靠新内容，本期跳过。</li>
+<li>Liz Ann Sonders (@lizannsonders)：24h 内未获取到可靠新内容（最新为2027展望访谈，非当日发帖），本期跳过。</li>
+<li>Brian Feroldi (@brianferoldi)：24h 内未获取到可靠新内容，本期跳过。</li>
+<li>Amit Is Investing (@amitisinvesting)：24h 内未获取到可靠新内容，本期跳过。</li>
+<li>Serenity / Serenity Research (@aleabitoreddit)：今日发帖建议压力测试下行情景——①2028年后资本开支削减 ②&quot;搁浅算力&quot;/数据中心放缓 ③（基准情形下）金融基本面恶化。影响：提示AI基建与融资链条的下行风险。来源：X原帖，https://x.com/aleabitoreddit/likes</li>
+</ul></div></section><section class="person" style="--pc:#86efac"><div class="person-head"><span class="bar" style="background:#86efac;box-shadow:0 0 12px #86efac"></span><h2>港股与 A 股</h2></div><div class="body"><blockquote><p>新年假期港股与A股表现平稳，恒指23,964.42（-0.03%）、上证3,842.19（+0.31%），今日无重大政策或资金面变化。</p></blockquote>
+<ul>
+<li>新年首周关注：美联储鹰派与加息预期、油价与地缘风险对亚洲市场的传导。</li>
+</ul>
+<p>---</p>
+<p>数据获取时间：2027-01-02 14:20 Asia/Shanghai。来源局限性：美股1月1日休市，行情为12月31日收盘数据；X言论部分依赖媒体转述与搜索时间戳，个别账号（Musk、Cathie Wood等）未能直接抓取主页确认原帖精确时间，无法确认的新言论如实标注；本简报经≥2来源交叉印证的数字（点位、涨跌幅）已核对，无法核实项已注明。</p></div></section>
+  </article>
+  <footer>生成于 2027-01-02 06:15</footer>
+</div>
+</body>
+</html>
